@@ -1,0 +1,2755 @@
+{
+  "total_questions": 250,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tính dân tộc của Nhà nước ta được thể hiện như thế nào dưới đây?",
+      "options": {
+        "A": "Nhà nước ta là Nhà nước của các dân tộc.",
+        "B": "Mỗi dân tộc có bản sắc riêng của mình.",
+        "C": "Nhà nước chăm lo lợi ích mọi mặt cho các dân tộc ở Việt Nam.",
+        "D": "Dân tộc nào cũng có chữ viết riêng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "question": "Những yếu tố tư tưởng XHCN được xuất hiện từ khi nào?",
+      "options": {
+        "A": "Chế độ tư bản chủ nghĩa ra đời.",
+        "B": "Sự xuất hiện chế độ tư hữu, xuất hiện giai cấp thống trị và bóc lột.",
+        "C": "Sự xuất hiện giai cấp công nhân.",
+        "D": "Thời cộng sản nguyên thủy."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "question": "“Tư liệu sản xuất chuyển thành tài sản chung, thì gia đình cá thể sẽ không còn là đơn vị kinh tế xã hội nữa. Việc nuôi dạy con cái trở thành công việc của xã hội”. Phát biểu này của ai?",
+      "options": {
+        "A": "Hồ Chí Minh.",
+        "B": "C.Mác.",
+        "C": "V.I.Lênin.",
+        "D": "Ph.Ăngghen."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 4,
+      "question": "Nội dung nào sau đây không thuộc nội dung bổ sung của Ph.Ăngghen và C.Mác vào chủ nghĩa xã hội khoa học thời kì 1848 đến Công xã Pari?",
+      "options": {
+        "A": "Tư tưởng xoá bỏ quan hệ sản xuất tư bản, xây dựng quan hệ sản xuất XHCN.",
+        "B": "Tư tưởng đập tan nhà nước tư sản, thiết lập chuyên chính vô sản.",
+        "C": "Tư tưởng sự kết hợp đấu tranh giai cấp vô sản với phong trào đấu tranh của nông dân.",
+        "D": "Tư tưởng xây dựng khối liên minh giai cấp công nhân và giai cấp nông dân."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "question": "Chọn đáp án đúng nhất, giai cấp công nhân và nhân dân lao động sử dụng nhà nước của mình, do mình làm chủ như một công cụ có hiệu lực để:",
+      "options": {
+        "A": "Đập tan nhà nước tư bản, xây dựng nhà nước XHCN.",
+        "B": "Thực thi quyền bình đẳng XHCN.",
+        "C": "Xây dựng xã hội hoàn toàn mới, thực thi quyền dân chủ XHCN.",
+        "D": "Cải tạo xã hội cũ và tổ chức xây dựng xã hội mới, theo lý tưởng và mục tiêu của CNXH."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 6,
+      "question": "Chức năng “trấn áp” của nhà nước XHCN là để:",
+      "options": {
+        "A": "Duy trì địa vị của giai cấp nắm quyền chiếm hữu tư liệu sản xuất chủ yếu của xã hội.",
+        "B": "Thể hiện quyền lực của giai cấp vô sản đối với giai cấp tư sản.",
+        "C": "Trấn áp giai cấp tư sản, trấn áp những phần tử chống đối giai cấp vô sản.",
+        "D": "Trấn áp giai cấp bóc lột đã bị lật đổ và phần tử chống đối để bảo vệ thành quả cách mạng."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 7,
+      "question": "Ở phương Tây, dân tộc xuất hiện khi:",
+      "options": {
+        "A": "Phương thức sản xuất tư bản chủ nghĩa được xác lập thay thế phương thức sản xuất phong kiến.",
+        "B": "Phương thức sản xuất phong kiến được xác lập thay thế phương thức sản xuất chiếm hữu nô lệ.",
+        "C": "Phương thức sản xuất xã chủ nghĩa được xác lập thay thế phương thức sản xuất tư bản chủ nghĩa.",
+        "D": "Phương thức sản xuất hàng hoá được xác lập thay thế phương thức sản xuất tự cung, tự cấp."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 8,
+      "question": "Trong thời kỳ quá độ lên CNXH ở Việt Nam, nhiệm vụ trung tâm mà giai cấp công nhân phải lãnh đạo thực hiện là:",
+      "options": {
+        "A": "Thực hiện dân chủ trong lĩnh vực chính trị.",
+        "B": "Thực hiện mục tiêu dân giàu, nước mạnh.",
+        "C": "Phát triển văn hoá, xây dựng con người XHCN.",
+        "D": "Phát triển kinh tế, tiến hành công nghiệp hoá, hiện đại hoá."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "question": "Sự hình thành và phát triển của Chủ nghĩa xã hội khoa học trải qua những thời kỳ nào sau đây?",
+      "options": {
+        "A": "C. Mác và Ph. Ăngghen phát triển chủ nghĩa xã hội khoa hoc; Lênin vận dụng và phát triển trong điều kiện mới; Sự vận dụng và phát triển sáng tạo sau Lênin đến nay.",
+        "B": "Trước công xã Pari; Sau công xã Pari; Trước cách mạng tháng Mười Nga;  Sau cách mạng tháng Mười Nga.",
+        "C": "Trước công xã Pari; Sau công xã Pari; Trước cách mạng tháng Mười Nga;  Sau cách mạng tháng Mười Nga; Sự vận dụng và phát triển sáng tạo sau Lênin đến nay.",
+        "D": "Từ 1848 đến Công xã Pari (1871); Sau Công xã Pari đến 1895; Trước cách mạng tháng Mười Nga;  Sau cách mạng tháng Mười Nga."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "question": "Ở nước ta, thực hiện có hiệu quả chính sách dân số là nhằm mục đích nào?",
+      "options": {
+        "A": "Đảm bảo trạt tự, an toàn xã hội.",
+        "B": "Thực hiện xóa đói, giảm nghèo.",
+        "C": "Ổn định mọi mặt đời sống xã hội, phát triển kinh tế.",
+        "D": "Thúc đẩy sản xuất phát triển."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Điều kiện khách quan của sứ mệnh giai cấp công nhân do:",
+      "options": {
+        "A": "Địa vị kinh tế và địa vị xã hội của giai cấp công nhân qui định.",
+        "B": "Địa vị chính trị và địa vị xã hội của giai cấp công nhân qui định.",
+        "C": "Địa vị kinh tế, chính trị – xã hội của giai cấp công nhân qui định.",
+        "D": "Địa vị lịch sử khách quan và mâu thuẫn khách quan trong phương thức sản xuất tư bản qui định."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "question": "Quyền nào của công dân thể hiện dân chủ trong lĩnh vực xã hội?",
+      "options": {
+        "A": "Quyền được hưởng bảo hiểm xã hội.",
+        "B": "Quyền được thông tin.",
+        "C": "Quyền tham gia quản lí nhà nước.",
+        "D": "Quyền khiếu nại."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 13,
+      "question": "Nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình là:",
+      "options": {
+        "A": "Đảng Cộng sản.",
+        "B": "Sự phát triển về số lượng và chất lượng của công nhân.",
+        "C": "Liên minh giai cấp công nhân với giai cấp nông dân và các tầng lớp khác trong xã hội.",
+        "D": "Quốc tế Cộng sản."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "question": "Để giải quyết việc làm, Nhà nước khuyến khích các doanh nghiệp:",
+      "options": {
+        "A": "Tạo ra nhiều sản phẩm.",
+        "B": "Tạo ra nhiều việc làm mới.",
+        "C": "Tăng thu nhập cho người lao động.",
+        "D": "Bảo vệ người lao động."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 15,
+      "question": "Giải quyết việc làm cho người lao động hiện nay ở nước ta nhằm:",
+      "options": {
+        "A": "Phát huy được tiền năng lao động.",
+        "B": "Sử dụng có hiệu quả nguồn lao động chất lượng cao.",
+        "C": "Nâng cao năng lực cạnh tranh của nền kinh tế.",
+        "D": "Huy động được nguồn vốn trong nhân dân."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "question": "Điểm tương đồng giữa giai cấp công nhân hiện nay và giai cấp công nhân truyền thống ở thế kỷ XIX, chọn đáp án đúng nhất:",
+      "options": {
+        "A": "Đều là LLSX hiện đại, chủ thể của sử dụng máy móc trong sản xuất.",
+        "B": "Đều là LLSX hàng đầu của xã hội đại diện cho máy móc, phương thức sản xuất tiên tiến.",
+        "C": "Đều là LLSX hàng đầu, bị giai cấp tư sản bóc lột, luôn là lực lượng đi đầu trong đấu tranh vì hoà bình, hợp tác và phát triển, dân chủ, tiến bộ XHCN.",
+        "D": "Đều là đại diện đi đầu cho các phong trào đấu tranh vì hoà bình, hợp tác và phát triển, vì dân sinh, dân chủ, tiến bộ xã hội và chủ nghĩa xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 17,
+      "question": "Chủ nghĩa xã hội khoa học ra đời khi nào?",
+      "options": {
+        "A": "Đầu Thế kỉ XIX.",
+        "B": "Những năm 40 của Thế kỉ XIX.",
+        "C": "Đầu Thế kỉ XX.",
+        "D": "Những năm 40 của Thế kỉ XX."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 18,
+      "question": "Sứ mệnh lịch sử của giai cấp công nhân thế giới hiện nay về nội dung kinh tế – xã hội là:",
+      "options": {
+        "A": "Giải quyết mâu thuẫn lợi ích cơ bản giữa nhân dân lao động với nhà nước tư bản.",
+        "B": "Giải quyết mâu thuẫn lợi ích cơ bản giữa nhân dân lao động với các tập đoàn kinh tế tư bản.",
+        "C": "Giải quyết mâu thuẫn lợi ích cơ bản giữa giai cấp vô sản với nhà nước tư bản, thiết lập nhà nước XHCN, thực hiện tiến bộ và công bằng, dân chủ xã hội.",
+        "D": "Giải quyết mâu thuẫn lợi ích cơ bản giữa giai cấp công nhân với giai cấp tư sản, phấn đấu cho việc xác lập một trật tự xã hội mới công bằng và bình đẳng."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 19,
+      "question": "Chọn đáp án đúng nhất. Đặc điểm dân tộc Việt Nam hiện nay:",
+      "options": {
+        "A": "Có sự chênh lệch về số dân giữa các tộc người.",
+        "B": "Dân tộc kinh được coi là tộc người chính.",
+        "C": "Các dân tộc có nền kinh tế phát triển đều nhau.",
+        "D": "Văn hoá các dân tộc được quy tụ lại với nhau."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "question": "Sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay là:",
+      "options": {
+        "A": "Giải quyết mâu thuẫn lợi ích cơ bản giữa giai cấp vô sản với nhà nước phong kiến, thiết lập nhà nước XHCN, thực hiện tiến bộ và công bằng, dân chủ xã hội.",
+        "B": "Giải quyết mâu thuẫn lợi ích cơ bản giữa giai cấp công nhân với giai cấp tư sản, phấn đấu cho việc xác lập một trật tự xã hội mới công bằng và bình đẳng.",
+        "C": "Lực lượng đi đầu trong sự nghiệp công nghiệp hoá, hiện đại hoá đất nước vì mục tiêu dân giàu nước, nước mạnh, dân chủ, công bằng, văn minh.",
+        "D": "Thực hiện cuộc cách mạng của đại đa số mưu lợi ích cho tuyệt đại đa số, nhờ việc hướng tới xây dựng một xã hội mới dựa trên công hữu những tư liệu sản xuất chủ yếu của xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "question": "Để thực hiện sứ mệnh lịch sử của giai cấp công nhân Việt Nam trong bối cảnh hiện nay phải đặc biệt coi trọng vấn đề nào?",
+      "options": {
+        "A": "Xây dựng, phát triển giai cấp công nhân lớn mạnh, hiện đại.",
+        "B": "Xây dựng, phát triển giai cấp công nhân lớn mạnh về số lượng và chất lượng.",
+        "C": "Bồi dưỡng tri thức, nắm vững khoa học – công nghệ của cách mạng công nghiệp lần thứ 4.",
+        "D": "Công tác xây dựng, chỉnh đốn Đảng, làm cho Đảng trong sạch, vững mạnh."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 22,
+      "question": "Nội dung: “Coi trọng giữ vững bản chất giai cấp công nhân và các nguyên tắc sinh hoạt của Đảng” nằm trong Đại hội nào?",
+      "options": {
+        "A": "Đại hội đại biểu toàn quốc lần thứ XII (2016).",
+        "B": "Đại hội đại biểu toàn quốc lần thứ XI (2011).",
+        "C": "Đại hội đại biểu toàn quốc lần thứ X (2006).",
+        "D": "Đại hội đại biểu toàn quốc lần thứ VIII (1996)."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 23,
+      "question": "Chọn đáp án KHÔNG đúng. Chủ nghĩa xã hội là:",
+      "options": {
+        "A": "Phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống lại áp bức, bất công, chống lại giai cấp thống trị.",
+        "B": "Trào lưu tư tưởng, lý luận phản ánh lý tưởng giải phóng nhân dân lao động ra khỏi ách áp bức, bóc lột, bất công.",
+        "C": "Một khoa học về sứ mệnh lịch sử của giai cấp công nhân; một chế độ xã hội tốt đẹp.",
+        "D": "Một lý tưởng mới về xã hội đại đồng, xã hội công bằng và tự trị."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 24,
+      "question": "Đội ngũ trí thức có vai trò như thế nào trong tiến trình đẩy mạnh công nghiệp hoá, hiện đại hoá và hội nhập quốc tế của Việt Nam hiện nay?",
+      "options": {
+        "A": "Đặc biệt quan trọng.",
+        "B": "Rất đặc biệt.",
+        "C": "Quan trọng.",
+        "D": "Quyết định."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 25,
+      "question": "Chủ nghĩa xã hội theo thuật ngữ tiếng Anh được viết là:",
+      "options": {
+        "A": "Socialism.",
+        "B": "Political Economic.",
+        "C": "Philosophy.",
+        "D": "Social democracy."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 26,
+      "question": "Chọn đáp án KHÔNG đúng. Dân tộc là cộng đồng chính trị – xã hội có đặc trưng cơ bản:",
+      "options": {
+        "A": "Có chung phương thức sinh hoạt kinh tế.",
+        "B": "Có lãnh thổ chung ổn định không bị chia cắt.",
+        "C": "Có sự quản lý của một nhà nước, nhà nước dân tộc độc lập.",
+        "D": "Có chung một ngôn ngữ giao tiếp."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "question": "Học thuyết về hình thái kinh tế – xã hội của C.Mác và Ph.Ăngghen chỉ ra lịch sử loài người trải qua mấy hình thái kinh tế – xã hội?",
+      "options": {
+        "A": "6 – Cộng sản nguyên thuỷ; Chiếm hữu nô lệ; Phong kiến chủ nghĩa; Chủ nghĩa tư bản; Chủ nghĩa xã hội; Cộng sản chủ nghĩa.",
+        "B": "5 – Cộng sản nguyên thuỷ; Chiếm hữu nô lệ; Phong kiến chủ nghĩa; Chủ nghĩa tư bản; Cộng sản chủ nghĩa.",
+        "C": "5 – Cộng sản nguyên thuỷ; Chiếm hữu nô lệ; Phong kiến chủ nghĩa; Chủ nghĩa tư bản; Xã hội chủ nghĩa.",
+        "D": "5 – Cộng sản nguyên thuỷ; Chiếm hữu nô lệ; Chủ nghĩa tư bản; Thời kỳ quá độ CNXH; Cộng sản chủ nghĩa."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "question": "Quyền lao động thể hiện dân chủ trong lĩnh vực nào?",
+      "options": {
+        "A": "Xã hội.",
+        "B": "Chính trị.",
+        "C": "Văn hóa.",
+        "D": "Kinh tế."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "question": "Tính tất yếu thay thế hình thái kinh tế – xã hội từ tư bản sang cộng sản chủ nghĩa xuất phát từ tiền đề quan trọng nhất là:",
+      "options": {
+        "A": "Sự phát triển của quan hệ sản xuất từ quan hệ sản xuất tư bản chủ nghĩa sang quan hệ sản xuất cộng sản chủ nghĩa.",
+        "B": "Sự phát triển của kiến trúc thượng tầng từ kiến trúc thượng tầng tư bản chủ nghĩa sang kiến trúc thượng tầng cộng sản chủ nghĩa.",
+        "C": "Sự phát triển của quan hệ sản xuất cộng sản chủ nghĩa phù hợp với sự phát triển của lực lượng sản xuất cộng sản chủ nghĩa.",
+        "D": "Sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 30,
+      "question": "“Học thuyết của Mác là học thuyết vạn năng vì nó là một học thuyết chính xác”, đánh giá này của ai?",
+      "options": {
+        "A": "Ph. Ăngghen.",
+        "B": "Hồ Chí Minh.",
+        "C": "D. Ricacdo.",
+        "D": "V.I. Lênin."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 31,
+      "question": "Có mấy loại hình quá độ lên cộng sản chủ nghĩa theo quan điểm của C.Mác và Ph.Ăngghen?",
+      "options": {
+        "A": "1 (Từ hình thái kinh tế – xã hội chủ nghĩa tư bản lên hình thái kinh tế – xã hội cộng sản chủ nghĩa).",
+        "B": "2 (Từ hình thái kinh tế – xã hội thấp hơn, bỏ qua chủ nghĩa tư bản lên cộng sản chủ nghĩa và từ hình thái kinh tế – xã hội tư bản chủ nghĩa phát triển lên chủ nghĩa cộng sản).",
+        "C": "1 (Từ hình thái kinh tế – xã hội phong kiến lên hình thái kinh tế – xã hội cộng sản chủ nghĩa).",
+        "D": "2 (Từ Từ hình thái kinh tế – xã hội phong kiến lên hình thái kinh tế – xã hội cộng sản chủ nghĩa và từ hình thái kinh tế – xã hội chủ nghĩa tư bản lên hình thái kinh tế – xã hội cộng sản chủ nghĩa)."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "question": "Điều kiện ra đời của chủ nghĩa xã hội theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học:",
+      "options": {
+        "A": "Sự phát triển của lực lượng sản xuất, sự trưởng thành của giai cấp công nhân và cách mạng vô sản dưới sự lãnh đạo của giai cấp công nhân – Đảng Cộng sản.",
+        "B": "Sự phát triển của quan hệ sản xuất, sự trưởng thành của giai cấp công nhân và cách mạng vô sản dưới sự lãnh đạo của giai cấp công nhân – Đảng Cộng sản.",
+        "C": "Sự phát triển của lực lượng sản xuất, sự trưởng thành của giai cấp công nhân và cách mạng tư sản dưới sự lãnh đạo của giai cấp tư sản.",
+        "D": "Sự phát triển của lực lượng sản xuất trong lòng xã hội tư bản và sự trưởng thành thực sự của giai cấp công nhân."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "question": "Những nội dung khái quát về một Nhà nước pháp quyền XHCN Việt Nam được thể hiện trong:",
+      "options": {
+        "A": "Cương lĩnh chính trị đầu tiên của Đảng.",
+        "B": "Chính cương vắn tắt và sách lược vắn tắt.",
+        "C": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+        "D": "Cương lĩnh xây dựng đất nước trong thời kỳ kháng chiến, kiến quốc."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, cách mạng vô sản trên thực tế được thực hiện theo con đường nào?",
+      "options": {
+        "A": "Đấu tranh chính trị.",
+        "B": "Đấu tranh chính trị và đấu tranh vũ trang.",
+        "C": "Bạo lực vũ trang.",
+        "D": "Nhân đạo, hoà bình."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 35,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, cách mạng vô sản trên lý thuyết có thể được thực hiện theo con đường nào?",
+      "options": {
+        "A": "Đấu tranh chính trị.",
+        "B": "Đấu tranh chính trị và đấu tranh vũ trang.",
+        "C": "Bạo lực vũ trang.",
+        "D": "Nhân đạo, hoà bình."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "question": "Chủ nghĩa xã hội mà nước ta đang xây dựng có mấy đặc trưng cơ bản?",
+      "options": {
+        "A": "Tám đặc trưng.",
+        "B": "Bốn đặc trưng.",
+        "C": "Sáu đặc trưng.",
+        "D": "Mười đặc trưng."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, đặc trưng cơ bản của giai đoạn đầu của xã hội cộng sản gồm mấy đặc trưng?",
+      "options": {
+        "A": "4 đặc trưng.",
+        "B": "5 đặc trưng.",
+        "C": "6 đặc trưng.",
+        "D": "7 đặc trưng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, chủ nghĩa xã hội phải là xã hội:",
+      "options": {
+        "A": "Giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người, tạo điều kiện để con người phát triển toàn diện.",
+        "B": "Giải phóng giai cấp nông dân, giải phóng xã hội, giải phóng con người, tạo điều kiện để con người phát triển toàn diện cá nhân.",
+        "C": "Giải phóng giai cấp công nhân, giải phóng dân tộc, giải phóng con người, tạo điều kiện để con người phát triển toàn diện giá trị bản thân.",
+        "D": "Giải phóng giai cấp vô sản, giải phóng con người khỏi áp bức, bóc lột, bất công, tạo điều kiện để con người phát triển toàn diện giá trị tập thể."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "question": "Trong tác phẩm “Tuyên ngôn Đảng Cộng sản”, sự khác biệt về chất giữa hình thái KTXH cộng sản chủ nghĩa với các hình thái KTXH ra đời trước là:",
+      "options": {
+        "A": "Kinh tế có nền tảng khoa học, kỹ thuật phát triển cao, năng suất lao động cao, nhận thức chính trị xã hội của người dân cao.",
+        "B": "Con người làm chủ tồn tại xã hội của chính mình, thì do đó làm chủ tự nhiên, làm chủ cả bản thân mình trở thành người tự do.",
+        "C": "Con người làm chủ tư liệu sản xuất, chinh phục tự nhiên, chinh phục vũ trụ, chinh phục bản thân mình để trở thành người tự do.",
+        "D": "Quan hệ sản xuất phát triển, con người làm chủ tư liệu sản xuất, chinh phục tự nhiên, chinh phục vũ trụ, chinh phục bản thân mình để trở thành người tự do."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 40,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, đặc trưng thể hiện thuộc tính bản chất của chủ nghĩa xã hội là:",
+      "options": {
+        "A": "Xã hội do giai cấp công nhân làm chủ.",
+        "B": "Xã hội do giai cấp vô sản làm chủ.",
+        "C": "Xã hội do lao động xã hội làm chủ.",
+        "D": "Xã hội do nhân dân lao động làm chủ."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "question": "C.Mác và Ph.Ăngghen đã chỉ rõ: “bước thứ nhất trong cách mạng công nhân là […]”. Chọn đáp án đúng nhất điền vào chổ trống.",
+      "options": {
+        "A": "Giai cấp vô sản biến thành giai cấp thống trị là giành lấy dân chủ.",
+        "B": "Giai cấp tư sản biến thành giai cấp bị thống trị là giành lấy dân chủ.",
+        "C": "Giai cấp tư sản biến thành giai cấp bị lật đổ là giành lấy dân chủ.",
+        "D": "Giai cấp công nhân thay thế giai cấp tư sản giành lấy chính quyền là giành lấy dân chủ."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "question": "Nền dân chủ xã hội chủ nghĩa gắn liền với:",
+      "options": {
+        "A": "Đạo đức.",
+        "B": "Phong tục.",
+        "C": "Truyền thống.",
+        "D": "Pháp luật."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 43,
+      "question": "Đặc trưng về lĩnh vực kinh tế của chủ nghĩa xã hội là:",
+      "options": {
+        "A": "Nền kinh tế phát triển cao, công nghiệp hoá, hiện đại hoá nhanh chóng.",
+        "B": "Đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước, thúc đẩy nhanh chóng chế độ sở hữu công cộng về tư liệu sản xuất chủ yếu.",
+        "C": "Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.",
+        "D": "Nền kinh tế phát triển cao dựa trên sự phát triển của khoa học công nghệ hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 44,
+      "question": "Hiện nay ở Việt Nam, để đảm bảo lợi ích của gia đình và sự phát triển bền vững của xã hội, thông điệp trong kế hoạch hoá gia đình là:",
+      "options": {
+        "A": "Nên có từ 1 đến 2 con.",
+        "B": "Nên sinh đủ 2 con.",
+        "C": "Nên sinh 1 con.",
+        "D": "Nên sinh 1 trai, 1 gái."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "question": "Theo quan điểm của V.I.Lênin, công thức ra đời chủ nghĩa xã hội dưới chế độ xô viết. Chọn đáp án đúng nhất.",
+      "options": {
+        "A": "Chính quyền xô viết + Trật tự ở đường sắt Phổ + Kỹ thuật và cách tổ chức các tơ rớt Mỹ + Ngành giáo dục quốc dân Mỹ etc. etc. + + = ∑(tổng số) = chủ nghĩa xã hội.",
+        "B": "Chính quyền cộng sản + Trật tự ở đường sắt Phổ + Kỹ thuật và cách tổ chức các tơ rớt Mỹ + Ngành giáo dục quốc dân Mỹ etc. etc. + + = ∑(tổng số) = chủ nghĩa xã hội.",
+        "C": "Chính quyền xô viết + Trật tự xã hội + Kỹ thuật và cách tổ chức các tơ rớt Mỹ + Ngành giáo dục quốc dân Mỹ etc. etc. + + = ∑(tổng số) = chủ nghĩa xã hội.",
+        "D": "Chính quyền xô viết + Tự do, bình đẳng, bác ái của Pháp + Kỹ thuật và cách tổ chức các tơ rớt Mỹ + Ngành giáo dục quốc dân Mỹ etc. etc. + + = ∑(tổng số) = chủ nghĩa xã hội."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, chủ nghĩa xã hội có nhà nước kiểu mới mang bản chất của:",
+      "options": {
+        "A": "Giai cấp vô sản, đại biểu cho lợi ích của giai cấp công nhân, nông dân, lao động trí thức.",
+        "B": "Giai cấp công nhân, đại biểu cho lợi ích, quyền lực và ý chí của nhân dân lao động.",
+        "C": "Giai cấp nắm trong tay quyền lực về chính trị và đại biểu quyền lợi cho giai cấp thống trị ấy.",
+        "D": "Nhân dân và các tầng lớp người lao động trong xã hội."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, trong chủ nghĩa xã hội phải thiết lập nhà nước:",
+      "options": {
+        "A": "Chuyên chính cộng sản.",
+        "B": "Chuyên chính dân tộc.",
+        "C": "Chuyên chính vô sản.",
+        "D": "Của dân, do dân, vì dân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, trong chủ nghĩa xã hội, văn hoá là:",
+      "options": {
+        "A": "Tiền đề tinh thần của xã hội, rèn luyện bản lĩnh người cách mạng, biến con người thành có ích cho xã hội.",
+        "B": "Tiền đề quan trọng cho sự phát triển kinh tế, xã hội, hun đúc và rèn luyện con người thành con người xã hội chủ nghĩa.",
+        "C": "Tiền đề quan trọng cho sự phát triển kinh tế, xã hội, văn hoá phải soi đường cho quốc dân đi.",
+        "D": "Nền tảng tinh thần, mục tiêu, động lực phát triển xã hội, trọng tâm là phát triển kinh tế."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 49,
+      "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, từ CNTB lên CNXH tất yểu phải trải qua thời kỳ nào?",
+      "options": {
+        "A": "Quá độ chính trị.",
+        "B": "Quá độ kinh tế.",
+        "C": "Quá độ tích luỹ tư bản.",
+        "D": "Quá độ."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "question": "Ở Việt Nam, quá độ lên CNXH bỏ qua chế độ TBCN, tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng TBCN. Nghĩa là:",
+      "options": {
+        "A": "Thời kỳ quá độ không còn quan hệ bóc lột và bị bóc lột.",
+        "B": "Thời kỳ quá độ vẫn còn quan hệ bóc lột và bị bóc lột, song quan hệ bóc lột tư bản chủ nghĩa không giữ vai trò thống trị.",
+        "C": "Thời kỳ quá độ vẫn còn quan hệ bóc lột và bị bóc lột, song quan hệ bóc lột xã hội chủ nghĩa không giữ vai trò thống trị.",
+        "D": "Thời kỳ quá độ vẫn còn quan hệ bóc lột và bị bóc lột, song quan hệ bóc lột tư bản chủ nghĩa dần dần bị xoá bỏ."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 51,
+      "question": "Quá độ lên CNXH bỏ qua chế độ TBCN ở Việt Nam là tạo ra sự biến đổi về […] của xã hội trên tất cả các lĩnh vực. Chọn đáp án đúng nhất điền vào chổ trống.",
+      "options": {
+        "A": "Lượng.",
+        "B": "Đời sống.",
+        "C": "Chất.",
+        "D": "Tinh thần."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 52,
+      "question": "Đặc trưng, phương hướng, nhiệm vụ xây dựng CNXH ở Việt Nam hiện nay trong Đại hội XI, XII của Đảng, gồm có:",
+      "options": {
+        "A": "5 đặc trưng, 5 phương hướng, 7 nhiệm vụ.",
+        "B": "6 đặc trưng, 6 phương hướng, 8 nhiệm vụ.",
+        "C": "7 đặc trưng, 7 phương hướng, 10 nhiệm vụ.",
+        "D": "8 đặc trưng, 8 phương hướng, 12 nhiệm vụ."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 53,
+      "question": "Thuật ngữ “dân chủ” ra đời vào khoảng thời gian nào?",
+      "options": {
+        "A": "Thế kỷ thứ VII – VI trước công nguyên.",
+        "B": "Thế kỷ thứ VII – VI sau công nguyên.",
+        "C": "Thế kỷ thứ V – IV trước công nguyên.",
+        "D": "Thế kỷ thứ V – IV sau công nguyên."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 54,
+      "question": "Các nhà tư tưởng Hy Lạp cổ đại đã dùng cụm từ nào sau đây để nói đến dân chủ?",
+      "options": {
+        "A": "democracy.",
+        "B": "demokratos.",
+        "C": "democracia.",
+        "D": "démocratie."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 55,
+      "question": "Chọn đáp án đúng nhất. Hôn nhân tiến bộ là:",
+      "options": {
+        "A": "Xuất phát từ tính tự nguyện của hai bên gia đình.",
+        "B": "Xuất phát từ hợp đồng được ký trước pháp luật.",
+        "C": "Xuất phát từ tính tự nguyện của một bên Nam hay Nữ.",
+        "D": "Xuất phát từ tình yêu lứa đôi."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 56,
+      "question": "Trên phương diện chế độ chính trị, xã hội thì dân chủ là:",
+      "options": {
+        "A": "Một hình thức hay hình thái nhà nước.",
+        "B": "Một nguyên tắc quản lý xã hội.",
+        "C": "Quyền lực thuộc về nhân dân.",
+        "D": "Một phạm trù vĩnh viễn."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 57,
+      "question": "Thực tiễn nào đánh dấu nền dân chủ XHCN chính thức được xác lập?",
+      "options": {
+        "A": "Công nghiệp hơi nước ở Anh năm 1791.",
+        "B": "Đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871.",
+        "C": "Cách mạng Tháng 10/1917 ở Nga.",
+        "D": "Đấu tranh giành chính quyền ở Mỹ năm 1776."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 58,
+      "question": "Quá trình phát triển của dân chủ XHCN từ thấp tới cao, có sự kế thừa chọn lọc trước hết giá trị của nền dân chủ nào?",
+      "options": {
+        "A": "Dân chủ nguyên thuỷ.",
+        "B": "Dân chủ chủ nô.",
+        "C": "Dân chủ xã hội chủ nghĩa.",
+        "D": "Dân chủ tư sản."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 59,
+      "question": "Nền sản xuất đại công nghiệp đã rèn luyện cho giai cấp công nhân những phẩm chất đặc biệt để đảm nhận vai trò lãnh đạo cách mạng:",
+      "options": {
+        "A": "Cần cù, chăm chỉ, sáng tạo.",
+        "B": "Chịu thương, chịu khó, đoàn kết.",
+        "C": "Chuyên môn, kỹ thuật cao, tinh thần hợp tác quốc tế, tâm lý giải phóng giai cấp vô sản thế giới.",
+        "D": "Tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 60,
+      "question": "Chủ nghĩa Mác – Lênin lưu ý: Càng hoàn thiện bao nhiêu, nền dân chủ XHCN lại càng tự tiêu vong bấy nhiêu. Điều này được hiểu là:",
+      "options": {
+        "A": "Tính chính trị của dân chủ sẽ mất đi, dân chủ trở thành một thói quen, một tập quán trong sinh hoạt xã hội.",
+        "B": "Tính dân chủ sẽ mất đi cùng với chế độ nhà nước cũng tiêu vong, không còn nữa.",
+        "C": "Tính dân chủ sẽ mất đi, thay vào đó là thực hiện dân chủ cộng sản chủ nghĩa.",
+        "D": "Tính quân chủ sẽ mất đi cùng với chế độ nhà nước cũng tiêu vong, không còn nữa."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 61,
+      "question": "Bản chất kinh tế của nền dân chủ XHCN khác với nền dân chủ tư sản là:",
+      "options": {
+        "A": "Chế độ công hữu tư liệu sản xuất và thực hiện chế độ phân phối theo kết quả lao động.",
+        "B": "Chế độ công hữu tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu.",
+        "C": "Chế độ sở hữu chung tư liệu sản xuất xã hội và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu.",
+        "D": "Chế độ công hữu tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo nhu cầu người lao động."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 62,
+      "question": "Nhà nước XHCN ra đời là kết quả của:",
+      "options": {
+        "A": "Cách mạng do giai cấp vô sản lãnh đạo, đập tan nhà nước tư sản.",
+        "B": "Cách mạng do giai cấp vô sản lãnh đạo, đập tan nhà nước tư sản, xây dựng nhà nước của giai cấp vô sản.",
+        "C": "Cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản.",
+        "D": "Cách mạng do giai cấp công nhân, nông dân tiến hành dưới sự lãnh đạo của Đảng Cộng sản."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 63,
+      "question": "Chọn đáp án KHÔNG đúng với sứ mệnh của nhà nước XHCN:",
+      "options": {
+        "A": "Xây dựng thành công chủ nghĩa xã hội.",
+        "B": "Đưa nhân dân lao động lên làm địa vị làm chủ trên tất cả các mặt của đời sống.",
+        "C": "Chăm lo cho lợi ích của đại đa số nhân dân lao động.",
+        "D": "Giải quyết mâu thuẫn trong xã hội; thực hiện xoá đói, giảm nghèo; thực hiện tiến bộ và công bằng xã hội."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 64,
+      "question": "Khẳng định nào sau đây không đúng về nội dung của dân chủ trong lĩnh vực chính trị?",
+      "options": {
+        "A": "Công dân có quyền bầu cử, ứng cử vào các cơ quan quyền lực nhà nước.",
+        "B": "Công dân có quyền tham gia quản lí nhà nước và xã hội.",
+        "C": "Công dân có quyền quyết định mọi vấn đề chung của Nhà nước.",
+        "D": "Công dân có quyền biểu quyết khi Nhà nước tổ chức trưng cầu ý dân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 65,
+      "question": "Về chính trị, nhà nước XHCN mang bản chất của:",
+      "options": {
+        "A": "Giai cấp công nhân – giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động.",
+        "B": "Giai cấp thống trị, nhằm bảo vệ và duy trì địa vị của mình.",
+        "C": "Giai cấp vô sản, nhằm giải phóng giai cấp của mình và giải phóng tất cả các tầng lớp nhân dân lao động khác trong xã hội.",
+        "D": "Giai cấp công nhân, nông dân và lao động trí óc."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 66,
+      "question": "Cơ sở, nền tảng pháp lý cho sự tồn tại và hình thành nên các mối quan hệ khác trong gia đình là gì?",
+      "options": {
+        "A": "Quan hệ huyết thống.",
+        "B": "Quan hệ kinh tế.",
+        "C": "Quan hệ nuôi dưỡng.",
+        "D": "Quan hệ hôn nhân."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 67,
+      "question": "Chọn đáp án KHÔNG đúng. Về văn hoá, xã hội, nhà nước XHCN được xây dựng trên nền tảng:",
+      "options": {
+        "A": "Lý luận của chủ nghĩa Mác – Lênin.",
+        "B": "Giá trị văn hoá Phương Tây.",
+        "C": "Giá trị văn hoá tiên tiến, tiến bộ của nhân loại.",
+        "D": "Bản sắc văn hoá tiên tiến, đậm đà riêng biệt của dân tộc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 68,
+      "question": "“Ở các nước XHCN, giai cấp công nhân thông qua quá trình công nghiệp hoá và thực hiện […] để tăng năng suất lao động xã hội”. Chọn cụm từ đúng vào chỗ trống.",
+      "options": {
+        "A": "Một kiểu tổ chức kinh tế mới.",
+        "B": "Một kiểu tổ chức sản xuất mới.",
+        "C": "Một kiểu tổ chức xã hội mới về lao động.",
+        "D": "Một kiểu tổ chức công nghiệp hoá mới về lao động."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 69,
+      "question": "Căn cứ vào phạm vi tác động của quyền lực nhà nước, chức năng của nhà nước XHCN được chia thành:",
+      "options": {
+        "A": "Chức năng chính trị; chức năng quân sự.",
+        "B": "Chức năng kinh tế; chức năng văn hoá, xã hội.",
+        "C": "Chức năng đối nội; chức năng đối ngoại.",
+        "D": "Chức năng trấn áp; chức năng tổ chức và xây dựng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 70,
+      "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, trong thời kỳ quá độ, chức năng trấn áp của nhà nước XHCN thể hiện:",
+      "options": {
+        "A": "Tồn tại như một tất yếu.",
+        "B": "Tồn tại nhưng không cần thiết.",
+        "C": "Tồn tại trong thời kì đầu của CNXH.",
+        "D": "Không cần tồn tại."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 71,
+      "question": "Chọn đáp án đúng nhất. Theo V.I.Lênin, nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN là:",
+      "options": {
+        "A": "Giải phóng toàn bộ người lao động trong xã hội.",
+        "B": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+        "C": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+        "D": "Giải phóng toàn bộ người lao động trong xã hội, phát triển toàn bộ cá nhân."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 72,
+      "question": "Chọn đáp án đúng nhất. Mối quan hệ giữa dân chủ XHCN với nhà nước XHCN là:",
+      "options": {
+        "A": "Dân chủ XHCN là mục đích cho việc xây dựng và hoạt động của nhà nước XHCN.",
+        "B": "Dân chủ XHCN là động lực cho việc xây dựng và hoạt động của nhà nước XHCN.",
+        "C": "Dân chủ XHCN là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước XHCN.",
+        "D": "Nhà nước XHCN là cơ quan ban hành cơ chế xây dựng dân chủ XHCN."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 73,
+      "question": "Khi các nguyên tắc của nền dân chủ XHCN bị vi phạm, thì việc xây dựng nhà nước XHCN có:",
+      "options": {
+        "A": "Quyền lực không thuộc về nhân dân.",
+        "B": "Quyền lực nhân dân biến thành quyền lực thuộc về giai cấp tư sản, phục vụ lợi ích của giai cấp tư sản.",
+        "C": "Quyền lực nhân dân biến thành quyền lực thuộc về giai cấp bóc lột, phục vụ lợi ích của giai cấp đó.",
+        "D": "Quyền lực nhân dân biến thành quyền lực của một nhóm người, phục vụ lợi ích của một nhóm người."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 74,
+      "question": "Quyền tự quyết dân tộc KHÔNG bao gồm:",
+      "options": {
+        "A": "Quyền phân lập thành quốc gia độc lập của các tộc người thiểu số trong một quốc gia đa tộc người.",
+        "B": "Quyền các dân tộc tự quyết định lấy vận mệnh và quyền tự lựa chọn chế độ chính trị.",
+        "C": "Quyền tách ra thành lập một quốc gia dân tộc độc lập và quyền tự nguyện liên hiệp với dân tộc khác.",
+        "D": "Quyền các dân tộc có quyền tự lựa chọn chế độ chính trị và con đường phát triển cho dân tộc mình."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 75,
+      "question": "“Xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa” gắn với “nắm vững chuyên chính vô sản” là quan điểm được nêu ra trong:",
+      "options": {
+        "A": "Đại hội Đảng toàn quốc lần thứ II.",
+        "B": "Đại hội Đảng toàn quốc lần thứ III.",
+        "C": "Đại hội Đảng toàn quốc lần thứ IV và lần thứ V.",
+        "D": "Đại hội Đảng toàn quốc lần thứ VI."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 76,
+      "question": "Quan điểm “Đảng phải quán triệt tư tưởng lấy dân làm gốc, xây dựng và phát huy quyền làm chủ của nhân dân lao động” được nêu ra trong văn kiện Đại hội Đảng lần thứ mấy?",
+      "options": {
+        "A": "Đại hội Đảng toàn quốc lần thứ V.",
+        "B": "Đại hội Đảng toàn quốc lần thứ VI.",
+        "C": "Đại hội Đảng toàn quốc lần thứ VII.",
+        "D": "Đại hội Đảng toàn quốc lần thứ IX."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 77,
+      "question": "Mục tiêu tổng quát của cách mạng Việt Nam trong Đại hội Đảng lần thứ XII:",
+      "options": {
+        "A": "Dân giàu, nước mạnh, xã hội công bằng, văn minh.",
+        "B": "Dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh.",
+        "C": "Dân chủ, dân giàu, nước mạnh, xã hội công bằng, văn minh.",
+        "D": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 78,
+      "question": "Bản chất dân chủ XHCN ở Việt Nam. Chọn đáp án KHÔNG đúng.",
+      "options": {
+        "A": "Được thực hiện ưu tiên trong lĩnh vực chính trị.",
+        "B": "Vừa là mục tiêu, vừa là động lực để xây dựng chủ nghĩa xã hội.",
+        "C": "Gắn liền với pháp luật.",
+        "D": "Do nhân dân làm chủ, quyền lực thuộc về nhân dân."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 79,
+      "question": "Bản chất dân chủ XHCN ở Việt Nam được thực hiện thông qua hình thức:",
+      "options": {
+        "A": "Dân chủ gián tiếp, dân chủ đại diện.",
+        "B": "Dân chủ gián tiếp, dân chủ trực tiếp.",
+        "C": "Dân chủ trực tiếp.",
+        "D": "Dân chủ uỷ quyền."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 80,
+      "question": "Chọn đáp án đúng nhất. Nước ta đang ở giai đoạn phát triển nào?",
+      "options": {
+        "A": "Chế độ cộng sản chủ nghĩa.",
+        "B": "Chế độ xã hội chủ nghĩa.",
+        "C": "Thời kì quá độ lên chủ nghĩa xã hội bỏ qua giai đoạn phát triển tư bản chủ nghĩa.",
+        "D": "Thời kì quá độ lên chủ nghĩa xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 81,
+      "question": "“Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong thực thi các quyền lập pháp, hành pháp, tư pháp” là quan điểm của:",
+      "options": {
+        "A": "Đại hội Đảng toàn quốc lần thứ IX.",
+        "B": "Chế độ xã hội chủ nghĩa.",
+        "C": "Đại hội Đảng toàn quốc lần thứ XI.",
+        "D": "Đại hội Đảng toàn quốc lần thứ XII."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 82,
+      "question": "Giai cấp công nhân trong quan hệ sản xuất TBCN, có:",
+      "options": {
+        "A": "Tư liệu sản xuất trong tay, làm chủ sức lao động của mình.",
+        "B": "Công cụ lao động trong tay, làm chủ sức lao động của mình.",
+        "C": "Không sở hữu tư liệu sản xuất, phải bán sức lao động cho nhà tư bản.",
+        "D": "Máy móc, học thuyết Mác – Lênin."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 83,
+      "question": "Chọn đáp án KHÔNG đúng. Để tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền XHCN cần:",
+      "options": {
+        "A": "Cải cách thể chế và phương thức hoạt động của Nhà nước.",
+        "B": "Xây dựng Nhà nước pháp quyền XHCN dưới sự lãnh đạo của nhân dân.",
+        "C": "Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực.",
+        "D": "Đấu tranh phòng chống tham nhũng, lãng phí, thực hành tiết kiệm."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 84,
+      "question": "Chọn đáp án đúng nhất. Cơ cấu xã hội là:",
+      "options": {
+        "A": "Hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý sản xuất.",
+        "B": "Những cộng đồng người cùng với mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị – xã hội … giữa con người với con người.",
+        "C": "Những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.",
+        "D": "Những cộng đồng người  và tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 85,
+      "question": "Thực hiện sứ mệnh lịch sử của mình trên lĩnh vực văn hoá, tư tưởng cần tập trung xây dựng hệ giá trị mới bao gồm:",
+      "options": {
+        "A": "Lao động; công bằng; dân chủ; bình đẳng và tự do.",
+        "B": "Lao động; công chính; dân chủ; tự do và bác ái.",
+        "C": "Công bằng; dân chủ; văn minh; tự do và bác ái.",
+        "D": "Dân chủ; công bằng; văn minh; bình đẳng và tự do."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 86,
+      "question": "Chọn đáp án đúng nhất. Cơ cấu xã hội - giai cấp là:",
+      "options": {
+        "A": "Những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.",
+        "B": "Hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu, về tổ chức sản xuất… giữa các giai cấp và tầng lớp đó.",
+        "C": "Hệ thống các giai cấp, tầng lớp xã hội tồn tại chủ quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu, về tổ chức sản xuất… giữa các giai cấp và tầng lớp đó.",
+        "D": "Những cộng đồng người cùng với mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị – xã hội … giữa con người với con người."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 87,
+      "question": "Dưới góc độ chính trị – xã hội, Chủ nghĩa xã hội khoa học tập trung nghiên cứu cơ cấu xã hội nào?",
+      "options": {
+        "A": "Cơ cấu xã hội – giai cấp.",
+        "B": "Cơ cấu xã hội – dân cư.",
+        "C": "Cơ cấu xã hội – dân tộc.",
+        "D": "Cơ cấu xã hội – tôn giáo."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 88,
+      "question": "Chọn đáp án KHÔNG đúng. Các giai cấp, tầng lớp xã hội và nhóm xã hội cơ bản trong cơ cấu xã hội – giai cấp của thời kì quá độ lên CNXH là:",
+      "options": {
+        "A": "Giai cấp công nhân.",
+        "B": "Giai cấp tư bản.",
+        "C": "Giai cấp nông dân.",
+        "D": "Tầng lớp doanh nhân."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 89,
+      "question": "Yếu tố quyết định mối quan hệ hợp tác và gắn bó chặt chẽ với nhau trong cơ cấu xã hội – giai cấp của thời kì quá độ lên CNXH là:",
+      "options": {
+        "A": "Chung sức xây dựng xã hội mới, xã hội XHCN.",
+        "B": "Chung sức xây dựng xã hội mới, loại bỏ những thói hư tật xấu của xã hội cũ để lại.",
+        "C": "Chung sức cải tạo xã hội cũ, xây dựng xã hội mới trên mọi lĩnh vực.",
+        "D": "Đoàn kết, nhất trí trong xây dựng xã hội XHCN công bằng, giàu mạnh."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 90,
+      "question": "Trong hệ thống xã hội, mỗi loại hình cơ cấu xã hội có vị trí và vai trò:",
+      "options": {
+        "A": "Hợp tác với nhau.",
+        "B": "Phụ thuộc lẫn nhau.",
+        "C": "Song song ngang nhau.",
+        "D": "Không ngang nhau."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 91,
+      "question": "Loại hình nào của cơ cấu xã hội có vị trí quan trọng nhất?",
+      "options": {
+        "A": "Cơ cấu xã hội – giai cấp.",
+        "B": "Cơ cấu xã hội – dân cư.",
+        "C": "Cơ cấu xã hội – dân tộc.",
+        "D": "Cơ cấu xã hội – tôn giáo."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 92,
+      "question": "Chọn đáp án KHÔNG đúng. Cơ cấu xã hội – giai cấp của thời kỳ quá độ lên CNXH có những biến đổi mang tính qui luật là:",
+      "options": {
+        "A": "Bị qui định bởi cơ cấu kinh tế của thời kỳ quá độ lên CNXH.",
+        "B": "Biến đổi gắn liền với sự phát triển của cách mạng vô sản.",
+        "C": "Biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới.",
+        "D": "Biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 93,
+      "question": "Sứ mệnh lịch sử của giai cấp công nhân xuất phát từ tiền đề kinh tế – xã hội với biểu hiện nổi bật:",
+      "options": {
+        "A": "Xã hội hoá sản xuất làm xuất hiện những tiền đề vật chất, thúc đẩy sự phát triển của xã hội, thúc đẩy sự vận động của mâu thuẫn cơ bản trong lòng phương thức sản xuất TBCN.",
+        "B": "Xã hội hoá sản xuất làm thúc đẩy mâu thuẫn giữa LLSX với tính chất chiếm hữu tư nhân TBCN về tư liệu sản xuất và sản sinh ra giai cấp công nhân, rèn luyện nó thành chủ thể để giải quyết mâu thuẫn.",
+        "C": "Giải quyết mâu thuẫn cơ bản về kinh tế và chính trị trong lòng phương thức sản xuất TBCN, đó là tính quy định khách quan, yêu cầu khách quan của sự vận động, phát triển của lịch sử từ TBCN lên CNXH.",
+        "D": "Thực hiện cuộc cách mạng của đại đa số mưu lợi ích cho tuyệt đại đa số, nhờ việc hướng tới xây dựng một xã hội mới dựa trên công hữu những tư liệu sản xuất chủ yếu của xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 94,
+      "question": "Cơ cấu kinh tế trong thời kì quá độ lên CNXH vận động theo:",
+      "options": {
+        "A": "Cơ chế kế hoạch hoá, tập trung.",
+        "B": "Cơ chế thị trường, có sự can thiệp của nhà nước trong khủng hoảng kinh tế.",
+        "C": "Cơ chế thị trường, có sự quản lý của Nhà nước pháp quyền XHCN.",
+        "D": "Cơ chế thị trường tự do cạnh canh với vai trò bàn tay vô hình của nhà nước."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 95,
+      "question": "Nội dung nào là một trong những phương hướng cơ bản của chính sách dân số ở nước ta?",
+      "options": {
+        "A": "Tăng cường công tác lãnh đạo và quản lí đối với công tác dân số.",
+        "B": "Tăng cường bộ máy Nhà nước đối với công tác dân số.",
+        "C": "Tiếp tục giảm tốc độ gia tằn dân số.",
+        "D": "Phân bố dân số hợp lí."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 96,
+      "question": "Xu hướng biến đổi cơ cấu kinh tế ở mỗi quốc gia khi bắt đầu thời kỳ quá độ diễn ra khác nhau là bởi vì:",
+      "options": {
+        "A": "Do qui định bởi sự khác biệt về trình độ phát triển kinh tế, về hoàn cảnh, điều kiện lịch sử cụ thể của mỗi nước.",
+        "B": "Do qui định bởi sự khác biệt về trình độ phát triển xã hội, về hoàn cảnh, điều kiện lịch sử cụ thể của mỗi nước.",
+        "C": "Do qui định bởi sự khác biệt về trình độ phát triển lực lượng sản xuất, về hoàn cảnh, điều kiện lịch sử cụ thể của mỗi nước.",
+        "D": "Do qui định bởi sự khác biệt về trình độ phát triển phương thức sản xuất, về hoàn cảnh, điều kiện lịch sử cụ thể của mỗi nước."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 97,
+      "question": "Chủ nghĩa xã hội khoa học nghiên cứu đối tượng trong lĩnh vực:",
+      "options": {
+        "A": "Chính trị – xã hội của đời sống xã hội.",
+        "B": "Kinh tế – chính trị của đời sống xã hội.",
+        "C": "Văn hoá – xã hội của đời sống xã hội.",
+        "D": "Văn hoá – chính trị của đời sống xã hội."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 98,
+      "question": "Chọn đáp án KHÔNG đúng theo chủ nghĩa Mác – Lênin cơ cấu xã hội – giai cấp, xuất hiện các tầng lớp xã hội mới là:",
+      "options": {
+        "A": "Tầng lớp doanh nhân.",
+        "B": "Tầng lớp tiểu chủ.",
+        "C": "Tầng lớp tri thức mới.",
+        "D": "Tầng lớp những người giàu có và trung lưu."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 99,
+      "question": "Trong cơ cấu xã hội – giai cấp, giai cấp hay tầng lớp nào giữ vai trò chủ đạo, tiên phong trong quá trình công nghiệp hoá, hiện đại hoá?",
+      "options": {
+        "A": "Giai cấp tư bản.",
+        "B": "Tầng lớp trí thức mới.",
+        "C": "Đảng Cộng sản.",
+        "D": "Giai cấp công nhân."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 100,
+      "question": "C.Mác và Ph.Ăngghen bắt đầu nghiên cứu các phong trào đấu tranh của giai cấp công nhân ở đâu và thời gian nào?",
+      "options": {
+        "A": "Châu Âu, ở Anh, Pháp vào giữa thế kỷ XIX.",
+        "B": "Châu Âu, ở Đức, Liên Xô vào giữa thế kỷ XIX.",
+        "C": "Châu Mỹ, ở Mỹ, Cuba vào giữa thế kỷ XIX.",
+        "D": "Châu Âu, ở Anh, Pháp vào đầu thế kỷ XIX."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 101,
+      "question": "C.Mác và Ph.Ăngghen cho rằng nguyên nhân thất bại của phong trào đấu tranh của giai cấp công nhân chủ yếu là do:",
+      "options": {
+        "A": "Không có đường lối cách mạng đúng đắn.",
+        "B": "Giai cấp công nhân đơn độc.",
+        "C": "Không có Đảng Cộng sản lãnh đạo.",
+        "D": "Không đoàn kết quốc tế."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 102,
+      "question": "Quy luật đấu tranh giai cấp mang tính phổ biến cho sự phát triển của các xã hội có giai cấp là:",
+      "options": {
+        "A": "Giai cấp nào muốn bảo vệ lợi ích cho giai cấp mình thì phải đứng lên thực hiện cuộc đấu tranh cách mạng để tự giải phóng chính mình.",
+        "B": "Giai cấp nào muốn bảo vệ lợi ích cho giai cấp mình thì phải tổ chức một cuộc đấu tranh để tự giải phóng chính mình.",
+        "C": "Mỗi giai cấp đứng ở vị trí trung tâm đều phải tìm cách liên minh với các giai cấp, tầng lớp xã hội khác có lợi ích phù hợp với mình.",
+        "D": "Mỗi giai cấp muốn đạt được quyền lực đều phải tìm cách liên minh với các giai cấp, tầng lớp xã hội khác có lợi ích phù hợp với mình."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 103,
+      "question": "V.I.Lênin khẳng định liên minh công, nông là vấn đề mang tính […] để đảm bảo cho thắng lợi cho cách mạng tháng Mười Nga năm 1917. Chọn đáp án đúng nhất điền vào chỗ trống.",
+      "options": {
+        "A": "Sống còn.",
+        "B": "Khách quan.",
+        "C": "Cần thiết.",
+        "D": "Nguyên tắc."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 104,
+      "question": "V.I.Lênin chủ trương mở rộng khối liên minh công, nông với các tầng lớp trong xã hội trong bước đầu thời kỳ quá độ lên CNXH là một hình thức:",
+      "options": {
+        "A": "Liên minh đặc biệt.",
+        "B": "Liên minh cá biệt.",
+        "C": "Liên minh tất yếu khách quan.",
+        "D": "Liên minh tất yếu chủ quan."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 105,
+      "question": "Việc hình thành khối liên minh công, nông, trí trong thời kỳ quá độ lên CNXH xuất phát từ:",
+      "options": {
+        "A": "Nhu cầu của cuộc cách mạng khoa học công nghệ.",
+        "B": "Nhu cầu và lợi ích kinh tế của chính họ.",
+        "C": "Nhu cầu của công nghiệp hoá, hiện đại hoá.",
+        "D": "Nhu cầu trở thành lãnh đạo xã hội của giai cấp công nhân."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 106,
+      "question": "Chọn đáp án KHÔNG đúng. Trong giai đoạn đầu thời kỳ quá độ, cơ cấu xã hội – giai cấp ở Việt Nam có điểm nổi bật:",
+      "options": {
+        "A": "Sự biến đổi cơ cấu vừa đảm bảo tính phổ biến, vừa mang tính đặc thù của xã hội Việt Nam.",
+        "B": "Trong sự biến đổi của cơ cấu, vị trí của các giai cấp, tầng lớp xã hội ngày càng được khẳng định.",
+        "C": "Sự biến đổi cơ cấu phụ thuộc vào qui luật biến đổi cơ cấu xã hội – giai cấp trên thế giới.",
+        "D": "Trong sự biến đổi của cơ cấu, vai trò của các giai cấp, tầng lớp xã hội ngày càng được khẳng định."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 107,
+      "question": "Sự chuyển đổi trong cơ cấu kinh tế thị trường dẫn đến biến đổi trong cơ cấu xã hội – giai cấp, hình thành cơ cấu xã hội – giai cấp đa dạng hơn ở Việt Nam được bắt đầu từ thời điểm nào?",
+      "options": {
+        "A": "Sau cách mạng tháng Tám năm 1945.",
+        "B": "Sau cách mạng thống nhất đất nước năm 1975.",
+        "C": "Từ Đại hội VI của Đảng năm 1986.",
+        "D": "Từ Đại hội VII của Đảng năm 1991."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 108,
+      "question": "Theo các nhà sáng lập chủ nghĩa xã hội khoa học, chủ nghĩa cộng sản ra đời dựa trên việc giải quyết mâu thuẫn giữa:",
+      "options": {
+        "A": "Sự ra đời của nền đại công nghiệp cơ khí với lợi ích của giai cấp vô sản.",
+        "B": "Sự phát triển của các công ty độc quyền với quyền lợi của đại bộ phận giai cấp công nhân.",
+        "C": "Sự phát triển của nhà nước tư bản độc quyền với quyền lợi của giai cấp vô sản và bần cùng hoá.",
+        "D": "Quan hệ sản xuất TBCN dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa với lực lượng sản xuất được cơ khí hoá, hiện đại hoá mang tính xã hội hoá cao."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 109,
+      "question": "Hiện nay ở Việt Nam, đội ngũ doanh nhân được Đảng chủ trương xây dựng thành:",
+      "options": {
+        "A": "Một đội ngũ đặc biệt.",
+        "B": "Một đội ngũ vững mạnh.",
+        "C": "Một đội ngũ tiềm năng.",
+        "D": "Một đội ngũ quan trọng."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 110,
+      "question": "Hiện nay ở Việt Nam, đội ngũ thanh niên được Đảng xác định là:",
+      "options": {
+        "A": "Giường cột của nước nhà, chủ nhân tương lai của đất nước.",
+        "B": "Mùa xuân của đất nước, chủ nhân tương lai của đất nước.",
+        "C": "Rường cột của nước nhà, chủ nhân tương lai của đất nước.",
+        "D": "Tuổi trẻ tương lai của đất nước."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 111,
+      "question": "Theo V.I.Lênin nội dung cơ bản nhất khi bước vào thời kỳ quá độ lên CNXH là:",
+      "options": {
+        "A": "Chính trị đã chuyển trọng tâm sang kinh tế.",
+        "B": "Kinh tế đã chuyển trọng tâm sang chính trị.",
+        "C": "Chính trị đã chuyển trọng tâm sang chính trị trong lĩnh vực dân chủ.",
+        "D": "Chính trị đã chuyển trọng tâm sang chính trị trong lĩnh vực kinh tế."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 112,
+      "question": "Nội dung văn hoá, xã hội của liên minh giai cấp, tầng lớp ở Việt Nam đòi hỏi phải:",
+      "options": {
+        "A": "Gắn tăng trưởng kinh tế với phát triển văn hoá, phát triển, xây dựng con người và thực hiện tiến bộ, công bằng xã hội.",
+        "B": "Gắn tăng trưởng kinh tế với phát triển văn hoá, phát triển, xây dựng con người và thực hiện giải quyết việc làm cho người lao động.",
+        "C": "Gắn tăng trưởng kinh tế với phát triển văn hoá, thực hiện tiến bộ, công bằng xã hội.",
+        "D": "Gắn phát triển kinh tế với văn hoá, xây dựng con người mới và thực hiện tiến bộ, công bằng xã hội."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 113,
+      "question": "Đảng ta đề ra bao nhiêu phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp và tăng cường khối liên minh giai cấp, tầng lớp trong xã hội Việt Nam?",
+      "options": {
+        "A": "Bốn phương hướng.",
+        "B": "Năm phương hướng.",
+        "C": "Sáu phương hướng.",
+        "D": "Tám phương hướng."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 114,
+      "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, dân tộc là quá trình phát triển lâu dài của xã hội loài người, trải qua các hình thức cộng đồng từ thấp đến cao:",
+      "options": {
+        "A": "Bộ lạc, bộ tộc, thị tộc, dân tộc.",
+        "B": "Bộ tộc, thị tộc, bộ lạc, dân tộc.",
+        "C": "Thị tộc, bộ lạc, bộ tộc, dân tộc.",
+        "D": "Thị tộc, công xã, bộ lạc, dân tộc."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 115,
+      "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, nguyên nhân nào quyết định sự biến đổi của cộng đồng dân tộc?",
+      "options": {
+        "A": "Sự biến đổi của các hình thức sở hữu.",
+        "B": "Sự biến đổi của các hình thức nhà nước.",
+        "C": "Sự biến đổi của lực lượng sản xuất.",
+        "D": "Sự biến đổi của phương thức sản xuất."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 116,
+      "question": "Tiền đề để cải tạo toàn diện, sâu sắc và triệt để xã hội cũ và xây dựng thành công xã hội mới là:",
+      "options": {
+        "A": "Giai cấp công nhân giành được quyền bình đẳng với các giai cấp khác trong xã hội.",
+        "B": "Giai cấp công nhân giành lấy quyền lực thống trị xã hội.",
+        "C": "Giai cấp nông dân, người lao động giành lấy quyền lực xã hội.",
+        "D": "Giai cấp công nhân đánh bại được giai cấp tư bản giành lấy quyền lực xã hội."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 117,
+      "question": "Ở phương Đông, dân tộc được hình thành trên cơ sở:",
+      "options": {
+        "A": "Một cộng đồng kinh tế phát triển tới một mức độ nhất định.",
+        "B": "Một nền văn hoá, một tâm lý dân tộc đã phát triển tương đối chín muồi.",
+        "C": "Một cộng đồng văn minh đã phát triển tương đối cao.",
+        "D": "Một cộng đồng các bộ tộc liên kết lại với nhau."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 118,
+      "question": "“Chế độ dân chủ vô sản so với bất kỳ chế độ dân chủ tư sản nào cũng dân chủ hơn gấp triệu lần..” là phát biểu của ai?",
+      "options": {
+        "A": "C. Mác.",
+        "B": "V.I.Lênin.",
+        "C": "Ph.Ăngghen.",
+        "D": "Hồ Chí Minh."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 119,
+      "question": "Dân tộc theo thuật ngữ tiếng Anh được viết là:",
+      "options": {
+        "A": "natie.",
+        "B": "nazioaren.",
+        "C": "nation.",
+        "D": "national."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 120,
+      "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, dân tộc được hiểu là:",
+      "options": {
+        "A": "Quốc gia dân tộc, tộc người.",
+        "B": "Cộng đồng người bao gồm nhiều tộc người.",
+        "C": "Cộng đồng người có chung lãnh thổ.",
+        "D": "Nhiều tộc người sinh sống trên một lãnh thổ."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 121,
+      "question": "Chọn đáp án KHÔNG đúng. Tộc người là cộng đồng người được hình thành lâu dài trong lịch sử có đặc trưng cơ bản:",
+      "options": {
+        "A": "Cộng đồng về ngôn ngữ.",
+        "B": "Cộng đồng về kinh tế.",
+        "C": "Cộng đồng về văn hoá.",
+        "D": "Ý thức tự giác tộc người."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 122,
+      "question": "V.I.Lênin phát hiện xu thế khách quan của sự phát triển quan hệ dân tộc:",
+      "options": {
+        "A": "Dân tộc thiểu số lấy dân tộc đa số làm chuẩn.",
+        "B": "Dân tộc thiểu số có xu hướng tách ra thành dân tộc độc lập.",
+        "C": "Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập.",
+        "D": "Dân tộc thiểu số đoàn kết lại với nhau hình thành cộng đồng dân tộc độc lập."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 123,
+      "question": "Nhà nước nào mà Lênin gọi là “nửa nhà nước”?",
+      "options": {
+        "A": "Nhà nước chủ nô.",
+        "B": "Nhà nước tư sản.",
+        "C": "Nhà nước XHCN.",
+        "D": "Nhà nước phong kiến."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 124,
+      "question": "“Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền tự quyết, liên hiệp công nhân tất cả các dân tộc lại”. Phát biểu này nằm trong tác phẩm nào?",
+      "options": {
+        "A": "Cương lĩnh dân tộc của chủ nghĩa Mác - Lênin.",
+        "B": "Cương lĩnh về các vấn đề dân tộc và vấn đề thuộc địa.",
+        "C": "Tuyên ngôn nhân quyền và dân quyền.",
+        "D": "Tuyên ngôn độc lập."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 125,
+      "question": "Sứ mệnh lịch sử của giai cấp công nhân không phải là thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác mà là:",
+      "options": {
+        "A": "Xoá bỏ triệt để chế độ tư hữu về tư liệu sản xuất.",
+        "B": "Xoá bỏ triệt để chế độ công hữu về tư liệu sản xuất.",
+        "C": "Xoá bỏ triệt để chế độ tàn dư tư bản chủ nghĩa.",
+        "D": "Xoá bỏ triệt để chế độ tàn dư phong kiến."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 126,
+      "question": "Quyền bình đẳng giữa các dân tộc là cơ sở để:",
+      "options": {
+        "A": "Thực hiện quyền dân tộc thuộc địa và xây dựng mối quan hệ đoàn kết giữa các dân tộc thuộc địa.",
+        "B": "Thực hiện quyền ngang nhau giữa các dân tộc thuộc địa và xây dựng mối quan hệ đoàn kết giữa các dân tộc thuộc địa.",
+        "C": "Thực hiện quyền dân tộc tự quyết và xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc.",
+        "D": "Thực hiện quyền dân tộc tự do và xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 127,
+      "question": "Quyền tự quyết dân tộc bao gồm:",
+      "options": {
+        "A": "Các dân tộc tự quyết định lấy vận mệnh và quyền tự lựa chọn chế độ chính trị.",
+        "B": "Các dân tộc thộc địa tự quyết định lấy vận mệnh và quyền tự lựa chọn chế độ chính trị.",
+        "C": "Các dân tộc có quyền tự lựa chọn chế độ chính trị và con đường phát triển cho dân tộc mình.",
+        "D": "Quyền tách ra thành lập một quốc gia dân tộc độc lập và quyền tự nguyện liên hiệp với dân tộc khác."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 128,
+      "question": "Theo V.I.Lênin, mục đích cao nhất, cuối cùng của những cải tạo xã hội chủ nghĩa là thực hiện theo nguyên tắc nào?",
+      "options": {
+        "A": "Làm theo năng lực, hưởng theo lao động.",
+        "B": "Làm theo lao động, hưởng theo năng lực.",
+        "C": "Làm theo năng lực, hưởng theo nhu cầu.",
+        "D": "Làm bao nhiêu, hưởng bấy nhiêu."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 129,
+      "question": "Liên hiệp công nhân các dân tộc phản ánh sự thống nhất giữa:",
+      "options": {
+        "A": "Công nhân các nước thuộc địa với công nhân các nước chính quốc.",
+        "B": "Giải phóng dân tộc với giải phóng giai cấp.",
+        "C": "Vấn đề dân tộc thuộc địa với vấn đề vô sản chính quốc.",
+        "D": "Vấn đề dân tộc với vấn đề giai cấp."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 130,
+      "question": "Giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa là:",
+      "options": {
+        "A": "Chủ nghĩa xã hội.",
+        "B": "Chủ nghĩa tư bản.",
+        "C": "Quá độ chủ nghĩa tư bản lên chủ nghĩa xã hội.",
+        "D": "Thời kì quá độ."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 131,
+      "question": "Việt Nam hiện nay có bao nhiêu tộc người sinh sống trên lãnh thổ đất nước?",
+      "options": {
+        "A": "54 dân tộc, trong đó có 52 tộc người thiểu số.",
+        "B": "54 dân tộc, trong đó có 53 tộc người thiểu số.",
+        "C": "55 dân tộc, trong đó có 53 tộc người thiểu số.",
+        "D": "55 dân tộc, trong đó có 54 tộc người thiểu số."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 132,
+      "question": "Trong Đại hội XI của Đảng nêu: “Đoàn kết dân tộc có vị trí […] quan trọng trong sự nghiệp cách mạng của nước ta”. Chọn đáp án đúng điền vào chỗ trống.",
+      "options": {
+        "A": "Đặc biệt.",
+        "B": "Sách lược.",
+        "C": "Vô cùng.",
+        "D": "Chiến lược."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 133,
+      "question": "Những chính sách dân tộc của Đảng, Nhà nước Việt Nam hiện nay chú trọng:",
+      "options": {
+        "A": "Tính cách mạng và tiến bộ, đồng thời còn mang tính nhân văn sâu sắc.",
+        "B": "Tính tiên tiến, đậm đà bản sắc văn hoá dân tộc.",
+        "C": "Tính khoa học, cách mạng và tính toàn diện sâu sắc.",
+        "D": "Tính tiến bộ và công bằng xã hội."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 134,
+      "question": "Những chính sách dân tộc của Đảng, Nhà nước Việt Nam hiện nay không cho phép:",
+      "options": {
+        "A": "Xây dựng tư tưởng văn hoá riêng biệt giữa các dân tộc anh em.",
+        "B": "Xuất hiện tư tưởng kì thị, chia rẽ dân tộc.",
+        "C": "Gây chia rẽ, mất đoàn kết trong nội bộ Đảng.",
+        "D": "Tiếp thu, giao lưu văn hoá với các dân tộc ở các quốc gia khác."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 135,
+      "question": "Chọn đáp án đúng nhất. Theo chủ nghĩa Mác – Lênin bản chất của tôn giáo là:",
+      "options": {
+        "A": "Một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan.",
+        "B": "Phản ánh hư ảo của những lực lượng bên ngoài chi phối cuộc sống hàng ngày của cong người.",
+        "C": "Một hiện tượng xã hội – văn hoá do con người sáng tạo ra, phản ánh ước mơ, suy nghĩ của họ.",
+        "D": "Một thực thể xã hội với các tiêu chí cơ bản: có niềm tin sâu sắc vào đấng siêu nhiên, thần linh."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 136,
+      "question": "Thế giới quan của tôn giáo theo chủ nghĩa Mác – Lênin là gì?",
+      "options": {
+        "A": "Thế giới quan duy vật.",
+        "B": "Thế giới quan duy vật siêu hình.",
+        "C": "Thế giới quan duy tâm chủ quan.",
+        "D": "Thế giới quan duy tâm."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 137,
+      "question": "Chọn đáp án KHÔNG đúng. Nguồn gốc của tôn giáo:",
+      "options": {
+        "A": "Nguồn gốc địa lý, lịch sử hình thành con người.",
+        "B": "Nguồn gốc tự nhiên, kinh tế – xã hội.",
+        "C": "Nguồn gốc nhận thức.",
+        "D": "Nguồn gốc tâm lý."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 138,
+      "question": "Khi giải quyết các vấn đề tôn giáo trong thời kỳ quá độ lên CNXH cần đảm bảo mấy nguyên tắc cơ bản?",
+      "options": {
+        "A": "Ba nguyên tắc.",
+        "B": "Bốn nguyên tắc.",
+        "C": "Năm nguyên tắc.",
+        "D": "Sáu nguyên tắc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 139,
+      "question": "Nhà nước pháp quyền XHCN được xây dựng ở Việt Nam hiện nay gồm mấy đặc điểm cơ bản?",
+      "options": {
+        "A": "Sáu đặc điểm cơ bản.",
+        "B": "Năm đặc điểm cơ bản.",
+        "C": "Bảy đặc điểm cơ bản.",
+        "D": "Tám đặc điểm cơ bản."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 140,
+      "question": "Hiện nay Việt Nam có bao nhiêu tôn giáo được công nhận tư cách pháp nhân?",
+      "options": {
+        "A": "11 Tôn giáo.",
+        "B": "12 Tôn giáo.",
+        "C": "13 Tôn giáo.",
+        "D": "14 Tôn giáo."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 141,
+      "question": "Trong chính sách tôn giáo của Đảng và Nhà nước ta hiện nay, nội dung cốt lõi của công tác tôn giáo là:",
+      "options": {
+        "A": "Công tác vận động quần chúng nêu cao tinh thần yêu nước, ý thức bảo vệ độc lập và thống nhất Tổ quốc.",
+        "B": "Công tác giáo dục quần chúng nêu cao tinh thần yêu nước, ý thức bảo vệ độc lập và thống nhất Tổ quốc.",
+        "C": "Công tác tuyên truyền tư tưởng tốt đẹp của tôn giáo, ý thức bảo vệ độc lập và thống nhất Tổ quốc.",
+        "D": "Công tác đào tạo quần chúng nêu cao tinh thần yêu nước, ý thức bảo vệ độc lập và thống nhất Tổ quốc."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 142,
+      "question": "Giai cấp công nhân Việt Nam bao gồm lực lượng nào? Chọn phương án đúng nhất.",
+      "options": {
+        "A": "Lao động chân tay và trí óc, làm công hưởng lương trong các loại hình sản xuất, kinh doanh và dịch vụ công nghiệp.",
+        "B": "Lao động giản đơn và trừu tượng, làm công hưởng lương trong các loại hình sản xuất, kinh doanh và dịch vụ công nghiệp.",
+        "C": "Lao động phức tạp và giản đơn, làm công hưởng lương trong các loại hình sản xuất, kinh doanh và dịch vụ công nghiệp.",
+        "D": "Lao động trí thức và giản đơn, làm công hưởng lương trong các loại hình sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 143,
+      "question": "Để giải quyết mối quan hệ dân tộc và tôn giáo ở Việt Nam hiện nay cần quán triệt mấy quan điểm?",
+      "options": {
+        "A": "Hai quan điểm chính.",
+        "B": "Ba quan điểm chính.",
+        "C": "Hai quan điểm chính và một quan điểm phụ.",
+        "D": "Ba quan điểm chính và một quan điểm phụ."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 144,
+      "question": "Chọn đáp án đúng nhất. Quan niệm gia đình được hiểu là:",
+      "options": {
+        "A": "Một cộng đồng người cá biệt, có vai trò xây dựng nên một xã hội.",
+        "B": "Hai người kết hôn, tiến tới việc sinh dưỡng thế hệ tương lai của loài người.",
+        "C": "Một cộng đồng người đặc biệt, có vai trò quyết định đến sự tồn tại và phát triển của xã hội.",
+        "D": "Một đơn vị đặc biệt quan trọng, là viên gạch đầu tiên để xây dựng nên ngôi nhà xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 145,
+      "question": "Dân chủ XHCN đánh dấu sự manh nha ra đời từ thực tiễn nào?",
+      "options": {
+        "A": "Công nghiệp hơi nước ở Anh năm 1791.",
+        "B": "Đấu tranh giai cấp ở Pháp và Công xã Pari năm 1871.",
+        "C": "Đấu tranh giành chính quyền ở Mỹ năm 1776.",
+        "D": "Cách mạng Tháng 10/1917 ở Nga."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 146,
+      "question": "Cơ sở nào là nền tảng để giữ gìn quan hệ hôn nhân gia đình tốt đẹp?",
+      "options": {
+        "A": "Hạnh phúc.",
+        "B": "Kinh tế.",
+        "C": "Môn đăng, hộ đối.",
+        "D": "Cảm xúc."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 147,
+      "question": "Mối quan hệ nào sau đây không phải là quan hệ huyết thống trong gia đình?",
+      "options": {
+        "A": "Ông nội – Cháu nội.",
+        "B": "Vợ – Chồng.",
+        "C": "Con Cô – Con cậu.",
+        "D": "Anh trai – Em gái."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 148,
+      "question": "Chọn đáp án KHÔNG đúng. Vị trí của gia đình trong xã hội:",
+      "options": {
+        "A": "Gia đình là tế bào của xã hội.",
+        "B": "Gia đình là tổ ấm, mang lại giá trị hạnh phúc, sự hài hoà trong đời sống cá nhân của mỗi thành viên.",
+        "C": "Gia đình là viên gạch đầu tiên xây dựng ngôi nhà xã hội.",
+        "D": "Gia đình là cầu nối giữa cá nhân với xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 149,
+      "question": "Chọn đáp án đúng nhất. Gia đình có vai trò quyết định đối với:",
+      "options": {
+        "A": "Cuộc sống cá nhân của tất cả các thành viên trong gia đình.",
+        "B": "Giáo dục tư tưởng lối sống cho các thành viên trong gia đình.",
+        "C": "Chính sách xã hội hoá giáo dục.",
+        "D": "Sự tồn tại, vận động và phát triển của xã hội."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 150,
+      "question": "“Với việc sản xuất ra tư liệu tiêu dùng, tư liệu sản xuất, tái sản xuất ra con người, gia đình như một tế bào tự nhiên, là một đơn vị cơ sở để tạo nên cơ thể – xã hội”. Câu trích dẫn này của ai?",
+      "options": {
+        "A": "Hồ Chí Minh.",
+        "B": "V.I.Lênin.",
+        "C": "C.Mác.",
+        "D": "Ph.Ăngghen."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 151,
+      "question": "Chọn đáp án đúng nhất. Gia đình có ảnh hưởng rất lớn đối với:",
+      "options": {
+        "A": "Mối quan hệ giữa các thành viên trong xã hội.",
+        "B": "Sự hình thành và phát triển nhân cách của từng người.",
+        "C": "Mối quan hệ giữa các thành viên trong gia đình.",
+        "D": "Sự tồn tại, vận động và phát triển của xã hội."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 152,
+      "question": "Trong xã hội phong kiến để duy trì chế độ bóc lột với quan hệ gia trưởng thì qui định đối với người phụ nữ là:",
+      "options": {
+        "A": "Chung thuỷ một chồng, nội trợ gia đình.",
+        "B": "Cha mẹ đặt đâu con ngồi đấy.",
+        "C": "Tuân thủ đầy đủ “tàm tòng”, “tứ đức”.",
+        "D": "Công, dung, ngôn, hạnh, hiếu thảo trong gia đình."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 153,
+      "question": "Hồ Chí Minh khẳng định: “Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội […]”. Chọn đáp án đúng điền vào chỗ trống.",
+      "options": {
+        "A": "Công bằng.",
+        "B": "Văn minh.",
+        "C": "Một nữa.",
+        "D": "Không công bằng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 154,
+      "question": "Trong chức năng giáo dục con người cần coi trọng:",
+      "options": {
+        "A": "Giáo dục của gia đình phải gắn liền với giáo dục của xã hội.",
+        "B": "Giáo dục của gia đình hơn giáo dục của xã hội.",
+        "C": "Giáo dục của xã hội hơn giáo dục của gia đình.",
+        "D": "Giáo dục xã hội, nhà trường phải đáp ứng yêu cầu lao động của xã hội."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 155,
+      "question": "Một trong những phương án để nâng cao chất lượng dân số ở nước ta là:",
+      "options": {
+        "A": "Nâng cao hiểu biết của người dân về sức khỏe sinh sản.",
+        "B": "Nâng cao đời sống của nhân dân.",
+        "C": "Nâng cao vai trò của gia đình.",
+        "D": "Nâng cao hiểu quả của công tác dân số."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 156,
+      "question": "Đặc thù của gia đình khác với các đơn vị kinh tế khác là ở chổ:",
+      "options": {
+        "A": "Tài chính làm ra của gia đình nhỏ hơn rất nhiều so với các đơn vị kinh tế khác trong xã hội.",
+        "B": "Gia đình là đơn vị duy nhất sản xuất và tái sản xuất ra sức lao động cho xã hội.",
+        "C": "Gia đình là đơn vị duy nhất tham gia vào quá trình tái sản xuất ra sức lao động cho xã hội.",
+        "D": "Gia đình tham gia trực tiếp vào sản xuất và tái sản xuất tư liệu tiêu dùng."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 157,
+      "question": "Tiêu dùng hợp lý trong gia đình có nghĩa là:",
+      "options": {
+        "A": "Sử dụng hết các khoản thu nhập trong gia đình cho chi tiêu hàng tháng.",
+        "B": "Sử dụng tối đa các khoản thu nhập của các thành viên để đảm bảo đời sống vật chất và tinh thần của họ.",
+        "C": "Sử dụng hợp lý các khoản thu nhập của các thành viên trong gia đình, đảm bảo đời sống vật chất, tinh thần của họ.",
+        "D": "Sử dụng hiệu quá các khoản thu nhập của các thành viên trong gia đình vào trong việc đầu tư sinh lời."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 158,
+      "question": "Chức năng văn hoá của gia đình là:",
+      "options": {
+        "A": "Thể hiện trình độ học vấn của các thành viên trong gia đình ấy.",
+        "B": "Thể hiện trình độ văn hoá của các thành viên trong gia đình.",
+        "C": "Giáo hoá, cảm hoá, chỗ dựa tinh thần cho các thành viên trong gia đình.",
+        "D": "Nơi lưu giữ, sáng tạo và thụ hưởng truyền thống văn hoá tốt đẹp của dân tộc, tộc người."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 159,
+      "question": "Chức năng chính trị của gia đình thể hiện:",
+      "options": {
+        "A": "Nơi tổ chức thực hiện và hưởng lợi từ chính sách, pháp luật của nhà nước và quy chế của làng xã.",
+        "B": "Nơi thể hiện quyền lực chính trị của Nhà nước đối với công dân.",
+        "C": "Nơi thể hiện quyền lực chính trị của công dân đối với Nhà nước.",
+        "D": "Nơi thể hiện trách nhiệm và nghĩa vụ của công dân đối với xây dựng hệ thống chính trị xã hội."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 160,
+      "question": "Cơ sở kinh tế – xã hội để xây dựng gia đình trong thời kỳ quá độ lên CNXH là:",
+      "options": {
+        "A": "Sự phát triển của cơ sở hạ tầng và kiến trúc thượng tầng phù hợp.",
+        "B": "Sự phát triển của lực lượng sản xuất và quan hệ sản xuất mới, XHCN.",
+        "C": "Sự phát triển của nền kinh tế khiến cho thu nhập lao động gia tăng.",
+        "D": "Sự phát triển của các cuộc cách mạng về khoa học công nghệ làm biến đổi phương thức sản xuất."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 161,
+      "question": "“Bước thứ hai và là bước chủ yếu là thủ tiêu chế độ tư hữu ruộng đất…có như thế mới mở đường giải phóng hoàn toàn và thật sự cho phụ nữ, thủ tiêu được chế độ nô lệ gia đình”. Phát biểu này của ai?",
+      "options": {
+        "A": "Hồ Chí Minh.",
+        "B": "C.Mác.",
+        "C": "V.I.Lênin.",
+        "D": "Ph.Ăngghen."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 162,
+      "question": "Chọn cụm từ đúng vào chỗ trống: “Chỉ có…là giai cấp duy nhất không có lợi ích riêng với nghĩa là tư hữu”.",
+      "options": {
+        "A": "Giai cấp tư sản.",
+        "B": "Giai cấp công nhân.",
+        "C": "Giai cấp nông dân.",
+        "D": "Giai cấp vô sản."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 163,
+      "question": "Cơ sở chính trị – xã hội để xây dựng gia đình trong thời kỳ quá độ lên CNXH là:",
+      "options": {
+        "A": "Thiết lập nhà nước của giai cấp công nhân và nhân dân lao động.",
+        "B": "Thiết lập chính quyền thuộc về các tầng lớp nhân dân lao động.",
+        "C": "Thiết lập các cơ quan hành chính Nhà nước trong sạch, vững mạnh, hoạt động có hiệu quả.",
+        "D": "Xây dựng Đảng trong sạch, vững mạnh, hoạt động có hiệu quả."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 164,
+      "question": "Công cụ để xoá bỏ những lệ cũ, lạc hậu, đè nặng lên vai người phụ nữ đồng thời thực hiện giải phóng phụ nũ và bảo vệ hạnh phúc gia đình trong thời kỳ quá độ lên CNXH là gì?",
+      "options": {
+        "A": "Luật pháp nghiêm minh.",
+        "B": "Nhà nước pháp quyền.",
+        "C": "Hội liên hiệp phụ nữ.",
+        "D": "Đạo đức XHCN."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 165,
+      "question": "Theo các nhà nghiên cứu CNHX khoa học, việc xây dựng gia đình dựa trên cơ sở kinh tế, chính trị mà thiếu đi cơ sở văn hoá thì dẫn đến:",
+      "options": {
+        "A": "Việc xây dựng gia đình sẽ khó khăn trăm bề.",
+        "B": "Việc xây dựng gia đình sẽ không đảm bảo được hạnh phúc.",
+        "C": "Việc xây dựng gia đình sẽ lệch lạc, không đạt hiệu quả cao.",
+        "D": "Việc xây dựng gia đình sẽ không đạt được gia đình văn hoá."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 166,
+      "question": "Giai cấp công nhân muốn thực hiện cuộc cách mạng triệt để phải thông qua đội tiên phong là:",
+      "options": {
+        "A": "Đảng Cộng sản Bônsevich.",
+        "B": "Đảng Cộng sản Việt Nam.",
+        "C": "Quốc tế Cộng sản.",
+        "D": "Đảng Cộng sản."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 167,
+      "question": "“Hôn nhân tự nguyện là đảm bảo cho nam nữ có quyền tự do trong kết hôn, không chấp nhận sự áp đặt của cha mẹ”. Hiểu câu nói này như thế nào?",
+      "options": {
+        "A": "Cha mẹ không áp đặt hôn nhân mà chỉ quan tâm, hướng dẫn con cái có nhận thức đúng, có trách nhiệm trong việc kết hôn.",
+        "B": "Cha mẹ không nên chỉ định đối tượng kết hôn cho con cái, mà chỉ mang tính chất giới thiệu những đối tượng nên kết hôn.",
+        "C": "Cha mẹ hoàn toàn không có quyền can thiệp vào cuộc sống hôn nhân của con cái.",
+        "D": "Cha mẹ chỉ nên đứng phía sau hỗ trợ, giúp đỡ nuôi dạy con cháu."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 168,
+      "question": "Chọn đáp án đúng nhất. Theo Ph.Ăngghen, hôn nhân tiến bộ còn là:",
+      "options": {
+        "A": "Quyền bình đẳng giữa nam và nữ trong hôn nhân.",
+        "B": "Bao hàm cả quyền tự do ly hôn khi tình yêu không còn nữa.",
+        "C": "Quyền bình đẳng về kinh tế giữa các thành viên trong gia đình.",
+        "D": "Quyền bình đẳng trong nuôi dạy con cái trong gia đình."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 169,
+      "question": "Chọn đáp án đúng nhất. Kết quả tất yếu của hôn nhân xuất phát từ tình yêu:",
+      "options": {
+        "A": "Gia đình hạnh phúc.",
+        "B": "Kết hôn.",
+        "C": "Hôn nhân một vợ một chồng.",
+        "D": "Được sự chứng nhận của pháp luật."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 170,
+      "question": "Quan hệ hôn nhân, gia đình là vấn đề của:",
+      "options": {
+        "A": "Riêng tư của mỗi gia đình.",
+        "B": "Riêng tư của mỗi cá nhân.",
+        "C": "Nhà nước quản lý.",
+        "D": "Quan hệ xã hội."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 171,
+      "question": "Nhà nước thể hiện ý chí, lợi ích và nguyện vọng của nhân dân là nói đến đặc điểm nào dưới đây?",
+      "options": {
+        "A": "Tính xã hội.",
+        "B": "Tính nhân dân.",
+        "C": "Tính giai cấp.",
+        "D": "Tính quần chúng."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 172,
+      "question": "Gia đình Việt Nam hiện nay có thể được gọi là:",
+      "options": {
+        "A": "Gia đình quá độ từ xã hội nông nghiệp cổ truyền sang xã hội công nghiệp hiện đại.",
+        "B": "Gia đình hiện đại hoá với lối sống mới, nếp sống mới.",
+        "C": "Gia đình văn hoá với các giá trị truyền thống của dân tộc được bảo tồn và truyền lưu.",
+        "D": "Gia đình mang văn hoá đặc tính của Phương Đông."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 173,
+      "question": "Theo C.Mác và Ph.Ăngghen, hình thái kinh tế – xã hội cộng sản chủ nghĩa phát triển:",
+      "options": {
+        "A": "Bỏ qua giai đoạn phong kiến tiến thẳng lên chủ nghĩa tư bản.",
+        "B": "Bỏ qua giai đoạn phát triển tư bản tiến thẳng lên chủ nghĩa xã hội.",
+        "C": "Từ thấp đến cao qua 2 giai đoạn, giai đoạn thấp và giai đoạn cao – giai đoạn cộng sản chủ nghĩa.",
+        "D": "Qua 2 giai đoạn, giai đoạn quá độ lên chủ nghĩa xã hội, giai đoạn chủ nghĩa cộng sản."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 174,
+      "question": "Chọn đáp án đúng. Trong xã hội Việt Nam hiện nay, sự biến đổi chức năng giáo dục:",
+      "options": {
+        "A": "Giáo dục gia đình là cơ sở của giáo dục xã hội.",
+        "B": "Giáo dục gia đình gắn bó mật thiết với giáo dục xã hội.",
+        "C": "Giáo dục xã hội bao trùm lên giáo dục gia đình.",
+        "D": "Giáo dục xã hội song song với giáo dục gia đình."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 175,
+      "question": "Văn kiện nào đánh dấu sự ra đời của chủ nghĩa xã hội khoa học?",
+      "options": {
+        "A": "Tuyên ngôn của Đảng Cộng sản.",
+        "B": "Tuyên ngôn độc lập Mỹ – 1776.",
+        "C": "Tuyên ngôn nhân quyền và dân quyền Pháp – 1791.",
+        "D": "Tuyên ngôn Đảng Cộng sản Việt Nam."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 176,
+      "question": "Chủ nghĩa xã hội khoa học trình bày bao nhiêu luận điểm cơ bản?",
+      "options": {
+        "A": "3 luận điểm.",
+        "B": "5 luận điểm.",
+        "C": "6 luận điểm.",
+        "D": "4 luận điểm."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 177,
+      "question": "Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tương trợ và giúp đỡ lẫn nhau cùng tiến bộ là:",
+      "options": {
+        "A": "Điểm mới trong xã hội Việt Nam.",
+        "B": "Đặc trưng cơ bản của chủ nghĩa xã hội ở Việt Nam.",
+        "C": "Biểu hiện của sự phát triển của các dân tộc.",
+        "D": "Đặc trưng quan trọng để xây dựng và phát triển đất nước."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 178,
+      "question": "Sự hình thành và phát triển của Chủ nghĩa xã hội khoa học trải qua mấy giai đoạn?",
+      "options": {
+        "A": "3 giai đoạn.",
+        "B": "2 giai đoạn.",
+        "C": "4 giai đoạn.",
+        "D": "5 giai đoạn."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 179,
+      "question": "Chọn đáp án đúng nhất theo chủ nghĩa Mác – Lênin chỉ ra điều kiện chủ quan để giai cấp công nhân hoàn thành sứ mệnh lịch sử của mình. Đó là:",
+      "options": {
+        "A": "Sự phát triển của bản thân giai cấp công nhân cả về số lượng và chất lượng.",
+        "B": "Sự xuất hiện của chính đảng vô sản kiểu mới của giai cấp công nhân.",
+        "C": "Sự liên minh giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp lao động khác.",
+        "D": "Sự liên minh giữa Công – Nông – Các tầng lớp lao động khác do giai cấp công nhân lãnh đạo với sự phát triển về số lượng, chất lượng và thông qua đội tiên phong là Đảng Cộng sản."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 180,
+      "question": "Chọn đáp án đúng nhất. V.I.Lênin phát hiện xu thế khách quan của sự phát triển quan hệ dân tộc:",
+      "options": {
+        "A": "Các dân tộc tộc người trong một quốc gia đoàn kết lại với nhau chống thế lực thù địch.",
+        "B": "Các dân tộc tộc người trong một quốc gia tự nguyện đoàn kết lại với nhau chống thế lực thù địch.",
+        "C": "Các dân tộc ở nhiều quốc gia thuộc địa khác nhau liên hiệp lại với nhau để xoá bỏ ách đô hộ của phong kiến thực dân.",
+        "D": "Các dân tộc trong từng quốc gia, các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 181,
+      "question": "Chủ nghĩa xã hội khoa học ra đời từ tiền đề là:",
+      "options": {
+        "A": "Sự chuyển biến lập trường triết học và lập trường chính trị của C. Mác và Ph. Ăngghen.",
+        "B": "Sự chuyển biến lập trường triết học và lập trường chính trị của Lênin.",
+        "C": "Sự chuyển biến lập trường triết học và lập trường chính trị của C. Mác; Ph. Ăngghen và Lênin.",
+        "D": "Sự chuyển biến lập trường triết học và lập trường chính trị từ duy tâm sang duy vật."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 182,
+      "question": "Sự ra đời của chủ nghĩa xã hội khoa học dựa vào điều kiện nào?",
+      "options": {
+        "A": "Điều kiện kinh tế, xã hội, khoa học tự nhiên.",
+        "B": "Điều kiện kinh tế, xã hội, khoa học tự nhiên, tư tưởng lý luận.",
+        "C": "Điều kiện xã hội, khoa học tự nhiên, tư tưởng lý luận.",
+        "D": "Điều kiện kinh tế, xã hội, tư tưởng lý luận."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 183,
+      "question": "Chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Chủ nghĩa Mác – Lênin, luận giải từ các giác độ triết học, kinh tế học chính trị, chính trị xã hội từ sự chuyển biến tất yếu của xã hội loài người.",
+        "B": "Một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin.",
+        "C": "Những yếu tố từ đó nảy sinh ra chế độ tương lai.",
+        "D": "Chủ nghĩa Mác – Lênin, luận giải từ các giác độ triết học, kinh tế học chính trị, chính trị xã hội từ sự chuyển biến tất yếu của xã hội loài người; một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 184,
+      "question": "Cơ sở phương pháp luận cho các nhà sáng lập chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Học thuyết Tiến hoá; Định luật Neuton; Định luật Talet.",
+        "B": "Học thuyết Tiến hoá; Định luật Neuton; Học thuyết tế bào.",
+        "C": "Học thuyết Tiến hoá; Định luật Bảo toàn và chuyển hoá năng lượng; Học thuyết tế bào.",
+        "D": "Học thuyết Tiến hoá; Định luật Neuton; Định luật Bảo toàn và chuyển hoá năng lượng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 185,
+      "question": "Tiền đề tư tưởng lý luận cho sự ra đời của chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Triết học cổ điển Đức; Kinh tế chính trị học cổ điển Anh; Chủ nghĩa không tưởng phê phán.",
+        "B": "Triết học cổ điển Anh; Kinh tế chính trị học cổ điển Anh; Chủ nghĩa phê phán.",
+        "C": "Triết học cổ điển Pháp; Kinh tế chính trị học cổ điển Anh; Chủ nghĩa không tưởng phê phán.",
+        "D": "Triết học Mác - Lênin; Kinh tế chính trị học cổ điển Anh; Chủ nghĩa không tưởng phê phán."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 186,
+      "question": "Chọn đáp án KHÔNG đúng. Ưu điểm của chủ nghĩa xã hội không tưởng là:",
+      "options": {
+        "A": "Thể hiện tinh thần phê phán, lên án chế độ quân chủ chuyên chế và chế độ TBCN bất công.",
+        "B": "Đưa ra nhiều luận điểm có giá trị về xã hội tương lai; về tổ chức sản xuất, phân phối; vai trò của khoa học, công nghệ; giải phóng lao động, giải phóng phụ nữ.",
+        "C": "Thức tỉnh giai cấp công nhân và người lao động trong cuộc đấu tranh chống chế độ quân chủ chuyên chế và chế độ TBCN bất công.",
+        "D": "Giúp chủ nghĩa tư bản chuyển từ tự do cạnh tranh sang độc quyền, chuẩn bị nền tảng kinh tế, xã hội cho giai cấp công nhân."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 187,
+      "question": "Trong tác phẩm nào sau đây phản ánh hạn chế của chủ nghĩa xã hội không tưởng:",
+      "options": {
+        "A": "Tuyên ngôn Đảng Cộng sản – Mác, Ăngghen.",
+        "B": "Ba nguồn gốc, ba bộ phận hợp thành chủ nghĩa Mác – V.I.Lênin.",
+        "C": "Chống Đuyrinh – Ph.Ăngghen.",
+        "D": "Làm gì? - V.I.Lênin."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 188,
+      "question": "Phát kiến vĩ đại nào của Ph. Ăngghen và C. Mác để khắc phục hạn chế của chủ nghĩa xã hội không tưởng?",
+      "options": {
+        "A": "Chủ nghĩa duy vật lịch sử.",
+        "B": "Học thuyết về giá trị thặng dư.",
+        "C": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân.",
+        "D": "Chủ nghĩa duy vật biện chứng."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 189,
+      "question": "“Sự diệt vong không tránh khỏi của CNTB và sự thắng lợi tất yếu của CNXH” là luận chứng và khẳng định về phương diện chính trị – xã hội của:",
+      "options": {
+        "A": "Học thuyết về giá trị thặng dư.",
+        "B": "Chủ nghĩa duy vật lịch sử.",
+        "C": "Chủ nghĩa duy vật biện chứng.",
+        "D": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 190,
+      "question": "Tác phẩm kinh điển chủ yếu của chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Tuyên ngôn của Đảng Cộng sản.",
+        "B": "Tuyên ngôn Đảng Cộng sản Việt Nam.",
+        "C": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân.",
+        "D": "Học thuyết về giá trị thặng dư."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 191,
+      "question": "Luận điểm nào sau đây không thuộc chủ nghĩa xã hội khoa học:",
+      "options": {
+        "A": "Logic phát triển tất yếu của xã hội là sự sụp đổ của của CNTB và sự thắng lợi của CNXH.",
+        "B": "Tính tất yếu của xã hội loài người là phải trải qua giai đoạn CNTB đi lên CNCS.",
+        "C": "Giai cấp công nhân là đội tiên phong xây dựng CNXH, có sứ mệnh thủ tiêu CNTB.",
+        "D": "Người cộng sản trên thế giới đoàn kết lại, liên minh lực lượng dân chủ đánh đổ chế độ phong kiến và TBCN. Tiến hành cuộc cách mạng không ngừng, có chiến lược, sách lược khôn khéo và kiên quyết."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 192,
+      "question": "Tác phẩm chủ yếu và cơ bản trình bày chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Chống Đuyrinh – Ph.Ăngghen.",
+        "B": "Làm gì? - V.I.Lênin.",
+        "C": "Bộ Tư bản – C.Mác.",
+        "D": "Tình cảnh nước Anh – Ph.Ăngghen."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 193,
+      "question": "Các tôn giáo hiện nay ở Việt Nam hoạt động:",
+      "options": {
+        "A": "Không cần dựa trên quy chuẩn pháp luật.",
+        "B": "Không cần dựa trên quy chuẩn đạo đức.",
+        "C": "Đan xen, hỗ trợ với nhau cùng phát triển.",
+        "D": "Bình đẳng trong khuôn khổ pháp luật."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 194,
+      "question": "Để thực hiện được quyền bình đẳng dân tộc, trước hết:",
+      "options": {
+        "A": "Phải thủ tiêu giai cấp tư sản.",
+        "B": "Phải thủ tiêu tình trạng áp bức giai cấp.",
+        "C": "Phải thủ tiêu nhà nước tư sản.",
+        "D": "Phải thủ tiêu bất bình đẳng giữa các dân tộc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 195,
+      "question": "Dựa trên cơ sở tổng kết kinh nghiệm cuộc cách mạng trong giai đoạn nào của giai cấp công nhân, Ph.Ăngghen và C.Mác tiếp tục phát triển nội dung của chủ nghĩa xã hội khoa học?",
+      "options": {
+        "A": "Từ năm 1948 đến 1952.",
+        "B": "Từ năm 1748 đến 1752.",
+        "C": "Từ năm 1850 đến 1852.",
+        "D": "Từ năm 1848 đến 1852."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 196,
+      "question": "Nội dung nào sau đây thuộc nội dung bổ sung của Ph.Ăngghen và C.Mác vào chủ nghĩa xã hội khoa học thời kì sau Công xã Pari đến 1895?",
+      "options": {
+        "A": "Tư tưởng xoá bỏ quan hệ sản xuất tư bản, xây dựng quan hệ sản xuất XHCN.",
+        "B": "Đập tan bộ máy nhà nước quan liêu, không đập tan toàn bộ bộ máy nhà nước tư sản nói chung.",
+        "C": "Tư tưởng đập tan nhà nước tư sản, thiết lập chuyên chính vô sản.",
+        "D": "Tư tưởng sự kết hợp đấu tranh giai cấp vô sản với phong trào đấu tranh của nông dân."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 197,
+      "question": "Theo quan điểm của các nhà sáng lập chủ nghĩa xã hội khoa học, cách mạng vô sản là cuộc cách mạng của:",
+      "options": {
+        "A": "Giai cấp tư sản tiến bộ lãnh đạo, cùng với tầng lớp trí thức có tư tưởng tiến bộ, hoà bình.",
+        "B": "Giai cấp công nhân và nhân dân lao động dưới sự lãnh đạo của Đảng Cộng sản.",
+        "C": "Giai cấp vô sản, tầng lớp tri thức và nhân dân lao động trong xã hội tư bản.",
+        "D": "Liên minh giai cấp công nhân – nông dân với các tầng lớp lao động trong xã hội tư bản."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 198,
+      "question": "Tác phẩm nào của Ph.Ăngghen đã luận chứng sự phát triển của chủ nghĩa xã hội từ không tưởng đến khoa học?",
+      "options": {
+        "A": "Gia đình thánh.",
+        "B": "Hệ tư tưởng Đức.",
+        "C": "Chống Đuyrinh.",
+        "D": "Tuyên ngôn Đảng Cộng sản."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 199,
+      "question": "Quan điểm nào sau đây là sự vận dụng sáng tạo nguyên lý cơ bản của chủ nghĩa xã hội khoa học của Lênin?",
+      "options": {
+        "A": "Cách mạng giải phóng dân tộc bản thân nó được giải quyết trong cách mạng vô sản.",
+        "B": "Cách mạng vô sản có thể nổ ra và thắng lợi một số nước, nơi CNTB chưa phải phát triển nhất.",
+        "C": "Cách mạng giải phóng dân tộc có khản năng nổ ra và giành thắng lợi trước cách mạng vô sản.",
+        "D": "Cách mạng giải phóng dân tộc phụ thuộc vào cách mạng vô sản ở chính quốc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 200,
+      "question": "Luận điểm nào sau đây không phải do V.I.Lênin viết bàn về những nguyên lý của chủ nghĩa xã hội khoa học trong thời kỳ mới?",
+      "options": {
+        "A": "Về chuyên chính vô sản; Thời kỳ quá độ chính trị từ CNTB lên CNCS.",
+        "B": "Về chế độ dân chủ: không có dân chủ thuần tuý hay dân chủ nói chung.",
+        "C": "Về thời kỳ quá độ chính trị từ các nước không qua giai đoạn tư bản tiến lên CNXH.",
+        "D": "Về cải cách hành chính bộ máy nhà nước và cương lĩnh xây dựng CNXH ở Nga."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 201,
+      "question": "“Thời đoạn Xtalin” trực tiếp vận dụng và phát triển chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Từ năm 1917 đến 1920.",
+        "B": "Từ năm 1920 đến 1924.",
+        "C": "Từ năm 1945 đến 1953.",
+        "D": "Từ năm 1924 đến 1953."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 202,
+      "question": "Giai cấp công nhân Việt Nam ra đời vào thời gian nào? Chọn đáp án đúng nhất.",
+      "options": {
+        "A": "Trước giai cấp tư sản Pháp vào đầu thế kỷ XIX.",
+        "B": "Trước giai cấp tư sản Việt Nam vào đầu thế kỷ XX.",
+        "C": "Trước giai cấp tư sản Pháp vào đầu thế kỷ XX.",
+        "D": "Trước giai cấp tư sản Việt Nam vào đầu thế kỷ XXI."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 203,
+      "question": "Hội nghị đại biểu các Đảng Cộng sản và công nhân quốc tế họp tại Matxcova (11-1957) đã tổng kết thông qua mấy qui luật chung của công cuộc cải tạo và xây dựng CNXH?",
+      "options": {
+        "A": "6 qui luật chung.",
+        "B": "7 qui luật chung.",
+        "C": "8 qui luật chung.",
+        "D": "9 qui luật chung."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 204,
+      "question": "Nhiệm vụ vô cùng quan trọng của chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Chống CNTB, bảo vệ CNXH.",
+        "B": "Phê phán đấu tranh bác bỏ tư tưởng chống cộng, chống CNXH, bảo vệ thành quả cách mạng XHCN.",
+        "C": "Phê phán, bác bỏ tư tưởng chống chủ nghĩa đế quốc, bảo vệ thành quả cách mạng tư sản.",
+        "D": "Chống CNTB, chống chế độ Phong kiến, bảo vệ thành quả cách mạng XHCN."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 205,
+      "question": "C.Mác và Ph.Ăngghen đã sử dụng thuật ngữ nào sau đây để chỉ về giai cấp công nhân?Chọn đáp án KHÔNG đúng. C.Mác và Ph.Ăngghen để chỉ về giai cấp công nhân đã dùng thuật ngữ:",
+      "options": {
+        "A": "Giai cấp vô sản.",
+        "B": "Giai cấp vô sản hiện đại.",
+        "C": "Giai cấp công nhân đại công nghiệp.",
+        "D": "Tầng lớp công nhân."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 206,
+      "question": "Con đẻ của nền đại công nghiệp tư bản chủ nghĩa là:",
+      "options": {
+        "A": "Giai cấp công nhân.",
+        "B": "Giai cấp vô sản.",
+        "C": "Giai cấp vô sản hiện đại.",
+        "D": "Giai cấp vô sản bần cùng."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 207,
+      "question": "Giai cấp công nhân được các nhà kinh điển xác định trên phương diện cơ bản nào?",
+      "options": {
+        "A": "Kinh tế – xã hội và chính trị – ngoại giao.",
+        "B": "Kinh tế – xã hội và chính trị – xã hội.",
+        "C": "Kinh tế – văn hoá và chính trị – xã hội.",
+        "D": "Kinh tế – ngoại giao và chính trị – quân sự."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 208,
+      "question": "Chọn đáp án KHÔNG đúng. Chức năng cơ bản của gia đình:",
+      "options": {
+        "A": "Tái sản xuất ra con người và nuôi dưỡng, giáo dục con người.",
+        "B": "Kinh tế và tổ chức tiêu dùng.",
+        "C": "Thoả mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình.",
+        "D": "Giúp tổ chức xã hội được tốt hơn."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 209,
+      "question": "Mâu thuẫn thể hiện tính chất đối kháng không thể điều hoà giữa giai cấp công nhân và giai cấp tư sản:",
+      "options": {
+        "A": "Mâu thuẫn về lợi ích kinh tế.",
+        "B": "Mâu thuẫn về lợi ích chính trị.",
+        "C": "Mâu thuẫn về chế độ tư hữu về tư liệu sản xuất.",
+        "D": "Mâu thuẫn giữa lực lượng sản xuất xã hội hoá ngày càng rộng lớn với quan hệ sản xuất TBCN."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 210,
+      "question": "Sự phát triển của giai cấp công nhân được qui định bởi:",
+      "options": {
+        "A": "Sự phát triển của giai cấp tư sản công nghiệp.",
+        "B": "Sự phát triển của giai cấp vô sản đại công nghiệp.",
+        "C": "Sự phát triển của phong trào công nhân quốc tế.",
+        "D": "Sự phát triển của chủ nghĩa đế quốc."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 211,
+      "question": "Chọn phương án đúng nhất theo Mác và Ăngghen đặc điểm nổi bật của giai cấp công nhân (giai cấp vô sản) là:",
+      "options": {
+        "A": "Giai cấp bị áp bức bóc lột nặng nề.",
+        "B": "Giai cấp lao động bằng phương thức công nghiệp với đặc trưng công cụ lao động là máy móc.",
+        "C": "Giai cấp có phương thức sản xuất hiện đại.",
+        "D": "Giai cấp có lý luận, lập trường vô sản."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 212,
+      "question": "Theo Mác và Ăngghen giai cấp công nhân đại biểu cho, chọn phương án đúng nhất:",
+      "options": {
+        "A": "Phương thức sản xuất hiện đại.",
+        "B": "Ý chí đấu tranh của giai cấp vô sản.",
+        "C": "Lực lượng, phương thức sản xuất tiên tiến, quyết định sự tồn tại và phát triển của xã hội hiện đại.",
+        "D": "Tinh thần cách mạng triệt để."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 213,
+      "question": "Mục tiêu cách mạng mà Đảng và nhân dân ta đang ra sức phấn đầu xây dựng là:",
+      "options": {
+        "A": "Chủ nghĩa quốc tế.",
+        "B": "Chủ nghĩa xã hội.",
+        "C": "Chủ nghĩa tư bản.",
+        "D": "Chủ nghĩa vô sản."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 214,
+      "question": "Phát kiến vĩ đại của Mác và Ăngghen cho tiền đề lý luận chủ nghĩa xã hội khoa học là:",
+      "options": {
+        "A": "Chủ nghĩa duy vật lịch sử; Học thuyết giá trị thặng dư.",
+        "B": "Chủ nghĩa duy vật lịch sử; Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp Công nhân.",
+        "C": "Chủ nghĩa duy vật lịch sử; Học thuyết giá trị thặng dư; Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp Công nhân.",
+        "D": "Chủ nghĩa duy vật lịch sử; Học thuyết các hình thái kinh tế xã hội; Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp Công nhân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 215,
+      "question": "Nội dung nào là đặc trưng cơ bản về chính trị của chủ nghĩa xã hội ở nước ta?",
+      "options": {
+        "A": "Là một xã hôi dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+        "B": "Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+        "C": "Con người được giải phóng khỏi áp bức, bất công.",
+        "D": "Do dân lao động làm chủ."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 216,
+      "question": "Điền vào chổ trống. “Bên cạnh những dấu vết của xã hội cũ, xuất hiện những yếu tố của xã hội mới, do vậy tất yếu sẽ diễn ra sự tồn tại […] giữa những giai cấp, tầng lớp cũ và mới”.",
+      "options": {
+        "A": "Song song.",
+        "B": "Đan xen.",
+        "C": "Kết hợp.",
+        "D": "Thay thế."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 217,
+      "question": "Chủ nghĩa xã hội mà nước ta đang xây dựng là một xã hội phát triển:",
+      "options": {
+        "A": "Ưu việt hơn các xã hội trước.",
+        "B": "Lợi thế hơn các xã hội trước.",
+        "C": "Nhanh chóng.",
+        "D": "Tự do."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 218,
+      "question": "Một trong những đặc trưng cơ bản của chủ nghĩa xã hội ở Việt Nam là:",
+      "options": {
+        "A": "Có nền văn hóa tiến bộ, đậm đà bản sắc dân tộc.",
+        "B": "Có nền văn hóa hiện đại.",
+        "C": "Có di sản văn hóa vật thể và phi vật thể.",
+        "D": "Có nguồn lao động dồn dào."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 219,
+      "question": "Sự kiện nào đánh dấu chủ nghĩa xã hội khoa học từ lý luận thành thực tiễn?",
+      "options": {
+        "A": "Nhà nước Xô viết, năm 1917.",
+        "B": "Cách mạng Tháng 10 Nga, năm 1917.",
+        "C": "Cách mạng vô sản Pháp.",
+        "D": "Nhà nước Công xã Pari."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 220,
+      "question": "Nguyên nhân nào lí giải cho việc nước ta đi lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là hoàn toàn đúng đắn?",
+      "options": {
+        "A": "Đi lên chủ nghĩa xã hội xóa bỏ áp bức, bóc lột.",
+        "B": "Đi lên chủ nghĩa xã hội la nhu cầu của nhiều nước trên thế giới.",
+        "C": "Tư bản chủ nghĩa là một chế độ còn duy trì tình trạng bóc lột.",
+        "D": "Chủ nghĩa xã hội là chế độ xã hội tốt đẹp và công bằng."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 221,
+      "question": "Nền dân chủ xã hội chủ nghĩa là nền dân chủ:",
+      "options": {
+        "A": "Của tất cả mọi người trong xã hội.",
+        "B": "Của những người lãnh đạo.",
+        "C": "Của nhân dân lao động.",
+        "D": "Của giai cấp công nhân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 222,
+      "question": "Các nhà sáng lập chủ nghĩa xã hội khoa học đã thừa nhận chủ nghĩa cộng sản ra đời dựa trên vai trò to lớn của:",
+      "options": {
+        "A": "C.Mác và Ph.Ăngghen.",
+        "B": "C.Mác, Ph.Ăngghen và V.I.Lênin.",
+        "C": "Chủ nghĩa tư bản.",
+        "D": "V.I.Lênin và cách mạng tháng 10/1917 – Nga."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 223,
+      "question": "Dân chủ xã hội chủ nghĩa là nền dân chủ:",
+      "options": {
+        "A": "Tuyệt đối nhất.",
+        "B": "Hoàn bị nhất.",
+        "C": "Rộng rãi nhất và triệt để nhất.",
+        "D": "Phổ biến nhất trong lịch sử."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 224,
+      "question": "Một trong những nội dung của dân chủ trong lĩnh vực chính trị được thể hiện ở:",
+      "options": {
+        "A": "Quyền bình đẳng nam nữ.",
+        "B": "Quyền tham gia quản lí nhà nước và xã hội.",
+        "C": "Quyền tự do kinh doanh.",
+        "D": "Quyền tự do lựa chọn nơi ở và làm việc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 225,
+      "question": "Giai cấp công nhân hiện nay và giai cấp công nhân truyền thống ở thế kỷ XIX:",
+      "options": {
+        "A": "Hoàn toàn tương đồng về bản chất và hình thức biểu hiện.",
+        "B": "Vừa có điểm tương đồng vừa có điểm khác biệt.",
+        "C": "Hoàn toàn khác biệt về bản chất và hình thức biểu hiện.",
+        "D": "Tương đồng về bản chất, khác biệt về hình thức."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 226,
+      "question": "Quyền nào sau đây là một trong những nội dung của dân chủ trong lĩnh vực chính trị ?",
+      "options": {
+        "A": "Quyền sáng tác văn học.",
+        "B": "Quyền tự do báo chí.",
+        "C": "Quyền lao động.",
+        "D": "Quyền bình đẳng nam nữ."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 227,
+      "question": "Chế độ dân chủ XHCN ở Việt Nam được xác lập từ thời điểm nào?",
+      "options": {
+        "A": "Sau Cách mạng tháng Tám năm 1945.",
+        "B": "Sau Cách mạng tháng Tư năm 1975.",
+        "C": "Từ năm 1976, khi đổi tên nước thành Cộng hoà xã hội chủ nghĩa Việt Nam.",
+        "D": "Từ Đại hội VI của Đảng năm 1986."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 228,
+      "question": "Quyền nào thể hiện dân chủ trong lĩnh vực văn hóa?",
+      "options": {
+        "A": "Quyền được đảm bảo về mặt tinh thần khi không còn khả năng lao động.",
+        "B": "Quyền tham gia thảo luận các vấn đề chung của cả nước.",
+        "C": "Quyền được thông tin, tự do ngôn luận, tự do báo chí.",
+        "D": "Quyền được hưởng lợi ích từ sáng tạo nghệ thuật của mình."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 229,
+      "question": "Nước ta quá độ lên chủ nghĩa xã hội theo hình thức nào dưới đây?",
+      "options": {
+        "A": "Quá độ trực tiếp.",
+        "B": "Quá độ gián tiếp.",
+        "C": "Quá độ nhảy vọt.",
+        "D": "Quá độ vừa gián tiếp vừa có bước nhảy vọt."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 230,
+      "question": "Đặc điểm nổi bật và bao trùm của thời quá độ lên chủ nghĩa xã hội ở nước ta là:",
+      "options": {
+        "A": "Xã hội dân giàu, nước mạnh, dân chủ, văn minh.",
+        "B": "Sự tồn tại đan xen và đáu tranh lẫn nhau giữa những yếu tố của xã hội mới và những tàn dư của xã hội cũ.",
+        "C": "Các dân tộc trong nước bình đẳng, đoàn kết.",
+        "D": "Nền kinh tế phát triển với trình độ cao."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 231,
+      "question": "Đời sống của nhân dân giữa những vùng, miền của đất nước còn có sự chênh lệch là đặc điểm của thời kì quá độ trong lĩnh vực nào?",
+      "options": {
+        "A": "Chính trị.",
+        "B": "Kinh tế.",
+        "C": "Tư tưởng và văn hóa.",
+        "D": "Xã hội."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 232,
+      "question": "Trên lĩnh vực tư tưởng và văn hóa, thời kì quá độ ở nước ta có đặc điểm gì?",
+      "options": {
+        "A": "Nền văn háo tiến bộ, đậm đà bản sắc dân tộc.",
+        "B": "Quá trình hội nhập với văn hóa thế giới diên ra mạnh mẽ.",
+        "C": "Còn tồn tại nhiều loại, nhiều khuynh hướng tư tưởng, văn hóa khác nhau.",
+        "D": "Các giá trị văn hóa truyền thống được giữ gìn, phát huy."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 233,
+      "question": "Quá độ từ xã hội tiền tư bản lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa là quá độ:",
+      "options": {
+        "A": "Gián tiếp.",
+        "B": "Nhảy vọt.",
+        "C": "Đứt quãng.",
+        "D": "Không cơ bản."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 234,
+      "question": "Nhà nước xuất hiện từ khi:",
+      "options": {
+        "A": "Con người xuất hiện.",
+        "B": "Xuất hiện chế độ cộng sản nguyên thủy.",
+        "C": "Mâu thuẫn giai cấp không thể điều hòa được.",
+        "D": "Phân hóa lao động."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 235,
+      "question": "Chọn đáp án KHÔNG đúng. Ở các nước quá độ lên CNXH với xuất phát điểm thấp, cơ cấu kinh tế biến đổi:",
+      "options": {
+        "A": "Từ nông nghiệp, công nghiệp sơ khai sang tăng tỉ trọng công nghiệp và dịch vụ, giảm tỉ trọng nông nghiệp.",
+        "B": "Từ cơ cấu vùng lãnh thổ chưa định hình sang hình thành các vùng, các trung tâm kinh tế lớn.",
+        "C": "Từ cơ cấu lực lượng sản xuất hiện đại nhưng không cân đối sang phát triển lực lượng sản xuất với trình độ công nghệ cao.",
+        "D": "Từ phương thức sản xuất thấp kém lạc hậu sang phương thức sản xuất hiện đại, tiên tiến hơn."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 236,
+      "question": "Chức năng cơ bản của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là:",
+      "options": {
+        "A": "Trấn áp các lực lượng phá hoại.",
+        "B": "Tổ chức và xây dựng.",
+        "C": "Giữ gìn chế độ xã hội.",
+        "D": "Giữ gìn trật tự xã hội, bảo vệ Tổ quốc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 237,
+      "question": "Theo quan điểm của Ph.Ăngghen, trong giai đoạn đầu của xã hội cộng sản – chủ nghĩa xã hội:",
+      "options": {
+        "A": "Phải làm cho lực lượng sản xuất tăng lên ngay lập tức đến mức cần thiết để xây dựng nền kinh tế công hữu.",
+        "B": "Phải làm cho lực lượng sản xuất tăng nhanh lập tức đến mức cần thiết để xây dựng nền kinh tế công hữu.",
+        "C": "Có thể làm cho lực lượng sản xuất hiện có tăng lên ngay lập tức đến mức cần thiết để xây dựng nền kinh tế công hữu.",
+        "D": "Không thể được cũng y như không thể làm cho lực lượng sản xuất hiện có tăng lên ngay lập tức đến mức cần thiết để xây dựng nền kinh tế công hữu."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 238,
+      "question": "Nội dung nào là một trong những mục tiêu của chính sách dân số nước ta?",
+      "options": {
+        "A": "Tuyên truyền, giáo dục biện pháp kế hoạch hóa gia đình.",
+        "B": "Tổ chức tốt bộ máy làm công tác dân số.",
+        "C": "Nâng cao chất lượng dân số.",
+        "D": "Phát triển nguồn nhân lực."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 239,
+      "question": "Chủ nghĩa Mác – Lênin nhấn mạnh: chừng nào con người và xã hội loài người còn tồn tại, văn minh nhân loại chưa bị diệt vong thì chừng đó dân chủ vẫn còn tồn tại với tư cách là:",
+      "options": {
+        "A": "Một giá trị văn minh trường tồn.",
+        "B": "Một giá trị văn hoá chung.",
+        "C": "Một giá trị nhân loại chung.",
+        "D": "Một giá trị nhân loại trường tồn."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 240,
+      "question": "Hành vi, việc làm nào sau đây vi phạm chính sách dân số của Đảng và Nhà nước?",
+      "options": {
+        "A": "Tuyên truyền, phổ biến biện pháp kế hoạch hóa gia đình.",
+        "B": "Cung cấp các phương tiện tránh thai.",
+        "C": "Cung cấp các dịch vụ dân số.",
+        "D": "Lựa chọn giới tính thai nhi dưới mọi hình thức."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 241,
+      "question": "Chất lượng dân số được đánh giá bằng yếu tố nào?",
+      "options": {
+        "A": "Tinh thần, niêm tin, mức sống.",
+        "B": "Tinh thần, trí tuệ, di truyền.",
+        "C": "Thể chất, tinh thần, nghề nghiệp.",
+        "D": "Thể chất, trí tuệ, tinh thần."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 242,
+      "question": "Chọn đáp án đúng nhất, giai cấp công nhân chỉ có thể giải phóng mình thông qua việc:",
+      "options": {
+        "A": "Thực hiện cách mạng bạo lực.",
+        "B": "Thực hiện đấu tranh bạo lực giai cấp.",
+        "C": "Đồng thời giải phóng các giai cấp bị áp bức bóc lột khác, giải phóng xã hội, giải phóng con người.",
+        "D": "Giải phóng giai cấp nông dân, giai cấp vô sản bần cùng thông qua hình thức bạo lực giành chính quyền."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 243,
+      "question": "Mục tiêu phân bố dân cư hợp lí của chính sách dân số nước ta để:",
+      "options": {
+        "A": "Giảm sự chênh lệch lao động giữa các vùng.",
+        "B": "Khai thác tiềm năng và phát huy thế mạnh của từng vùng, miền.",
+        "C": "Hạn chế tập trung đông dân cư vào đô thị lớn.",
+        "D": "Giảm lao động thừa ở thành thị."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 244,
+      "question": "Chọn đáp án KHÔNG đúng. Dân tộc Việt Nam hiện nay có đặc điểm nổi bật:",
+      "options": {
+        "A": "Các dân tộc ở Việt Nam có trình độ phát triển không đều.",
+        "B": "Các dân tộc Việt Nam có truyền thống đoàn kết gắn bó lâu đời trong cộng đồng dân tộc – quốc gia thống nhất.",
+        "C": "Các dân tộc cư trú theo từng vùng lãnh thổ riêng biệt, dân tộc thiểu số sống chủ yếu ở vùng đồi núi.",
+        "D": "Mỗi dân tộc có bản sắc văn hoá riêng, góp phần tạo nên sự phong phú đa dạng của nền văn hoá Việt Nam thống nhất."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 245,
+      "question": "Quan niệm dân gian nào ảnh hưởng xấu đến chính sách dân số của Nhà nước?",
+      "options": {
+        "A": "Cơn hơn cha là nhà có phước.",
+        "B": "Một giọt máu đào hơn ao nước lã.",
+        "C": "Cha mẹ sinh con trời sinh tính.",
+        "D": "Đông con hơn nhiều của."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 246,
+      "question": "Theo Ph.Ăngghen, với tư cách là một hình thái nhà nước, một chế độ chính trị thì trong lịch sử nhân loại, cho đến nay có mấy chế độ dân chủ ra đời?",
+      "options": {
+        "A": "2 (dân chủ tư sản; dân chủ XHCN).",
+        "B": "3 (dân chủ nguyên thuỷ; dân chủ tư sản; dân chủ XHCN).",
+        "C": "4 (dân chủ nguyên thuỷ; dân chủ chủ nô; dân chủ tư sản; dân chủ XHCN).",
+        "D": "3 (dân chủ chủ nô; dân chủ tư sản; dân chủ XHCN)."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 247,
+      "question": "Biện pháp nào sau đây là thực hiện chính sách giải quyết việc làm?",
+      "options": {
+        "A": "Mở rộng các hình tức trợ giúp người nghèo.",
+        "B": "Mở rộng hệ thống trường lớp.",
+        "C": "Bồi dưỡng đội ngũ cán bộ quản lí.",
+        "D": "Nâng cao trình độ người lao động."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 248,
+      "question": "Nội dung sứ mệnh lịch sử của giai cấp công nhân được thể hiện trong lĩnh vực:",
+      "options": {
+        "A": "Kinh tế, chính trị, xã hội, văn hoá, tư tưởng.",
+        "B": "Kinh tế, quân sự, chính trị, văn hoá, xã hội.",
+        "C": "Xã hội, quân sự, chính trị, ngoại giao, kinh tế.",
+        "D": "Ngoại giao, chính trị, xã hội, văn hoá, kinh tế."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 249,
+      "question": "Chọn đáp án KHÔNG đúng. Phân loại cơ cấu xã hội:",
+      "options": {
+        "A": "Cơ cấu xã hội – dân cư, dân tộc, tôn giáo.",
+        "B": "Cơ cấu xã hội – nghề nghiệp.",
+        "C": "Cơ cấu xã hội – giai cấp.",
+        "D": "Cơ cấu xã hội – lao động."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 250,
+      "question": "Căn cứ vào phạm vi tác động của quyền lực nhà nước, chức năng Nhà nước xã hội chủ nghĩa được chia thành:",
+      "options": {
+        "A": "Chức năng đối nội, chức năng đối ngoại.",
+        "B": "Chức năng kinh tế, chức năng chính trị.",
+        "C": "Chức năng giai cấp, chức năng xã hội.",
+        "D": "Chức năng đối nội, chức năng chính trị."
+      },
+      "answer": "A"
+    }
+  ]
+}
